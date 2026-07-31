@@ -1,0 +1,51 @@
+cmd/mcgo/main.go
+  s_b1d061ec182ac5::t_b130e5787fc271 32-33,40,87-92,128,152,167-169,216
+  s_b1d061ec182ac5::t_26c0ed34e15d30 22,34,39,50-51,61-74,84,99,110-116,133-142
+  s_b1d061ec182ac5::t_ffddbb30aafb69 143-144
+internal/client/receiver_test.go
+  s_b1d061ec182ac5::t_53538322a2da03 1-137
+internal/server/legacy_test.go
+  s_b1d061ec182ac5::t_46fe947be22997 1-21
+  s_b1d061ec182ac5::t_216bca47f096eb 22-36
+cmd/mcgo/main_test.go
+  s_b1d061ec182ac5::t_dd4e264add0546 1-96
+cmd/mcgo/app_test.go
+  s_b1d061ec182ac5::t_04711338a71b37 315-317
+  s_b1d061ec182ac5::t_e76b85354a881c 288
+  s_b1d061ec182ac5::t_831fd7c2460a68 254-264,268-276,290
+  s_b1d061ec182ac5::t_b130e5787fc271 265-267,277-287,289,299
+cmd/mcgo/app.go
+  s_b1d061ec182ac5::t_e4b6e5bb01becc 517-521,531-533,546-548
+  s_b1d061ec182ac5::t_26c0ed34e15d30 33-34
+  s_b1d061ec182ac5::t_b130e5787fc271 38,69-80,82-84,371,385-387,512,515
+  s_b1d061ec182ac5::t_a2d33f48f94cf2 26,47,49,178-180,202-260,311-318,342,344
+  s_b1d061ec182ac5::t_221bbe4816fd51 516
+  s_b1d061ec182ac5::t_e76b85354a881c 81
+  s_b1d061ec182ac5::t_539e7db9a99412 177
+internal/archcheck/deps_test.go
+  s_b1d061ec182ac5::t_3e51f87fca716f 83-99
+  s_b1d061ec182ac5::t_3306f830d15741 100-124
+internal/client/receiver.go
+  s_b1d061ec182ac5::t_4ca90b68e84fa1 1-100
+cmd/mcgo/storage_test.go
+  s_b1d061ec182ac5::t_8c59b97cc06b48 12
+  s_b1d061ec182ac5::t_e76b85354a881c 226,228
+  s_b1d061ec182ac5::t_fd38935e89c2af 57-71,257
+  s_b1d061ec182ac5::t_5c02db31864189 134,206,254-256
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.18",
+  "base_commit_sha": "701c5f30fb839b614e91ac19e2bd89f79db9cf20",
+  "prompts": {},
+  "sessions": {
+    "s_b1d061ec182ac5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fb3c8-79e9-70c1-8c00-86412dd3809b",
+        "model": "gpt-5.6-terra"
+      },
+      "human_author": null
+    }
+  }
+}
