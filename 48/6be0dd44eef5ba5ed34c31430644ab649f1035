@@ -1,0 +1,23 @@
+docs/superpowers/specs/2026-07-31-m3c-multiplayer-sync-design.md
+  s_b1d061ec182ac5::t_5f5b264f2618d1 65,285,296-300,309-312,457-458
+  s_b1d061ec182ac5::t_d1440ff86a1a34 1-64,66-270,274-284,286-295,301-308,313-359,362-378,383-416,421-456,459-467,470-522,525-547
+  s_b1d061ec182ac5::t_7440ca52a6145c 271-273,379-382
+  s_b1d061ec182ac5::t_2f5c144f0bdc23 360-361
+  s_b1d061ec182ac5::t_1936d4ea72101b 417-420,468-469,523-524
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.18",
+  "base_commit_sha": "486be0dd44eef5ba5ed34c31430644ab649f1035",
+  "prompts": {},
+  "sessions": {
+    "s_b1d061ec182ac5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fb3c8-79e9-70c1-8c00-86412dd3809b",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "chenyang <904852749@qq.com>"
+    }
+  }
+}
