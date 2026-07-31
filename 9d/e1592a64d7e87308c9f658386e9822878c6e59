@@ -1,0 +1,94 @@
+internal/server/subscription_test.go
+  s_b1d061ec182ac5::t_03683d17332750 26
+internal/server/publication_test.go
+  s_b1d061ec182ac5::t_ab570a83476132 197
+internal/server/persistence_test.go
+  s_b1d061ec182ac5::t_ab570a83476132 941,1121
+internal/server/attached_test.go
+  s_b1d061ec182ac5::t_ab570a83476132 27
+internal/client/receiver_test.go
+  s_b1d061ec182ac5::t_53538322a2da03 1-137
+cmd/mcgo/main_test.go
+  s_b1d061ec182ac5::t_dd4e264add0546 1-96
+internal/server/acquire_test.go
+  s_b1d061ec182ac5::t_ab570a83476132 93,116,156
+cmd/mcgo/main.go
+  s_b1d061ec182ac5::t_26c0ed34e15d30 22,34,39,50-51,61-74,84,99,110-116,133-142
+  s_b1d061ec182ac5::t_b130e5787fc271 32-33,40,87-92,128,152,167-169,216
+  s_b1d061ec182ac5::t_ffddbb30aafb69 143-144
+internal/server/world_setup_external_test.go
+  s_b1d061ec182ac5::t_c88d6ed4dcb5c1 19-24
+  s_b1d061ec182ac5::t_0ad4cf62f84b16 25-40
+  s_b1d061ec182ac5::t_03683d17332750 1-18
+internal/server/player_integration_test.go
+  s_b1d061ec182ac5::t_ab570a83476132 241,537,619
+internal/server/world_setup_test.go
+  s_b1d061ec182ac5::t_bdf350c792dd99 29-32
+  s_b1d061ec182ac5::t_ebf76c728f59d8 1-28
+internal/client/receiver.go
+  s_b1d061ec182ac5::t_4ca90b68e84fa1 1-100
+internal/server/player_test.go
+  s_b1d061ec182ac5::t_ab570a83476132 46,120,260,266,484,496
+internal/server/tick_test.go
+  s_b1d061ec182ac5::t_03683d17332750 21
+internal/server/persistence_integration_test.go
+  s_b1d061ec182ac5::t_03683d17332750 356,376,493
+internal/server/generator_test.go
+  s_b1d061ec182ac5::t_03683d17332750 21
+internal/server/shutdown_test.go
+  s_b1d061ec182ac5::t_ab570a83476132 382,601
+cmd/mcgo/app.go
+  s_b1d061ec182ac5::t_0d3314cb7af993 130,554
+  s_b1d061ec182ac5::t_539e7db9a99412 223
+  s_b1d061ec182ac5::t_26c0ed34e15d30 33-34
+  s_b1d061ec182ac5::t_b629fcea9a8028 49,84-97,99-122,126-128
+  s_b1d061ec182ac5::t_2a0aca8662c39f 243-251,254,270,273-276,279,281,284,301-308,323,337,341
+  s_b1d061ec182ac5::t_1008d68954081d 278,296
+  s_b1d061ec182ac5::t_221bbe4816fd51 700
+  s_b1d061ec182ac5::t_e4b6e5bb01becc 701-705,715-717,730-732
+  s_b1d061ec182ac5::t_0ca724db5ae7e0 129,257,425-553
+  s_b1d061ec182ac5::t_172f9db9af8287 82,98,123-125,315
+  s_b1d061ec182ac5::t_b130e5787fc271 38,69-80,83,555,569-571,696,699
+  s_b1d061ec182ac5::t_a2d33f48f94cf2 26,47,224-226,252-253,255-256,258-269,271-272,277,280,282,285-295,297-300,309-313,365-372,396,398
+  s_b1d061ec182ac5::t_e76b85354a881c 81
+cmd/mcgo/app_test.go
+  s_b1d061ec182ac5::t_1ef60408cdc843 165
+  s_b1d061ec182ac5::t_8f4e3f0ce8d472 260-263,266-267,269-283,285-288,302-304,319,322,325-326,328,335-336,585-594
+  s_b1d061ec182ac5::t_5c395db02c19f4 308-312
+  s_b1d061ec182ac5::t_b130e5787fc271 739-741,751-761,766,776
+  s_b1d061ec182ac5::t_e76b85354a881c 762
+  s_b1d061ec182ac5::t_633ad911419429 9,20-21,166-258,337-497,500-584,621-632
+  s_b1d061ec182ac5::t_42f37041430292 17,259,264-265,268,284,289-301,305-307,313-318,320-321,323-324,327,329-334,595-611,614-618
+  s_b1d061ec182ac5::t_fa901cd700373e 498-499,612-613,619,763-765
+  s_b1d061ec182ac5::t_d08885d5bba346 634
+  s_b1d061ec182ac5::t_831fd7c2460a68 633,728-738,742-750,767
+  s_b1d061ec182ac5::t_04711338a71b37 792-794
+  s_b1d061ec182ac5::t_a012fd71b164a9 620
+internal/archcheck/deps_test.go
+  s_b1d061ec182ac5::t_3306f830d15741 100-124
+  s_b1d061ec182ac5::t_3e51f87fca716f 83-99
+cmd/mcgo/storage_test.go
+  s_b1d061ec182ac5::t_d616032a6bd2f0 57
+  s_b1d061ec182ac5::t_8c59b97cc06b48 12
+  s_b1d061ec182ac5::t_fd38935e89c2af 58-71,257
+  s_b1d061ec182ac5::t_e76b85354a881c 226,228
+  s_b1d061ec182ac5::t_5c02db31864189 134,206,254-256
+internal/server/integration_test.go
+  s_b1d061ec182ac5::t_03683d17332750 23,29
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.18",
+  "base_commit_sha": "9de1592a64d7e87308c9f658386e9822878c6e59",
+  "prompts": {},
+  "sessions": {
+    "s_b1d061ec182ac5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fb3c8-79e9-70c1-8c00-86412dd3809b",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": null
+    }
+  }
+}
