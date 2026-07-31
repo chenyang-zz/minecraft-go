@@ -1,0 +1,59 @@
+internal/network/login.go
+  s_b1d061ec182ac5::t_74a1f183a220fb 90-97,100
+internal/network/message.go
+  s_b1d061ec182ac5::t_74a1f183a220fb 71-73,87-92
+  s_b1d061ec182ac5::t_04bef19f8c777f 93
+internal/server/publication.go
+  s_b1d061ec182ac5::t_b99d6bce5e3841 18-19,202-208
+internal/network/transport_consistency_test.go
+  s_b1d061ec182ac5::t_a3d4c4f1c64fbb 8-9,120-144,147
+  s_b1d061ec182ac5::t_c910ae1ca8f6d5 148-149
+  s_b1d061ec182ac5::t_d97cd4f54e45c3 145-146
+internal/server/publication_test.go
+  s_b1d061ec182ac5::t_0cee781d04d536 207-208
+  s_b1d061ec182ac5::t_b246210a4df860 180-206,209-253
+cmd/mcgo/app.go
+  s_b1d061ec182ac5::t_b55b09b153b65e 290-293
+  s_b1d061ec182ac5::t_3262a39c6df7ff 461-462,465,470,472,478-480
+  s_b1d061ec182ac5::t_81fb7edd332d0b 344
+  s_b1d061ec182ac5::t_f25dbfee3c6192 442-443,456,476
+internal/network/packet.go
+  s_b1d061ec182ac5::t_74a1f183a220fb 154
+internal/sim/spawn.go
+  s_b1d061ec182ac5::t_15a01cf5f30018 192-195
+internal/network/codec.go
+  s_b1d061ec182ac5::t_74a1f183a220fb 95,196-202,510
+internal/network/login_test.go
+  s_b1d061ec182ac5::t_a3d4c4f1c64fbb 50-64
+cmd/mcgo/app_test.go
+  s_b1d061ec182ac5::t_c232fe7ac1b0a8 38-115,402
+  s_b1d061ec182ac5::t_a136139d34eb27 346,363,365,400-401
+cmd/mcgo/main.go
+  s_b1d061ec182ac5::t_81fb7edd332d0b 3
+internal/network/packet_test.go
+  s_b1d061ec182ac5::t_a3d4c4f1c64fbb 48-49
+internal/sim/player_restore_test.go
+  s_b1d061ec182ac5::t_ac77afaf241918 4,71-131
+  s_b1d061ec182ac5::t_98224cf7e97513 132
+internal/network/login_tcp_regression_test.go
+  s_b1d061ec182ac5::t_a3d4c4f1c64fbb 1-17,20-22,24,26-28,30-57,59-82,84,88-89,91-92,94-95,97-115
+  s_b1d061ec182ac5::t_7a172c2ee3b928 25
+  s_b1d061ec182ac5::t_b55b09b153b65e 29,58,83,85-87,90,93,96
+  s_b1d061ec182ac5::t_839eca41e139e3 18-19,23
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.18",
+  "base_commit_sha": "2bd58524081027dc19ff60c94e00ae9bb75930fa",
+  "prompts": {},
+  "sessions": {
+    "s_b1d061ec182ac5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fb3c8-79e9-70c1-8c00-86412dd3809b",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": null
+    }
+  }
+}
