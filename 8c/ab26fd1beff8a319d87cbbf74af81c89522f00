@@ -1,0 +1,80 @@
+cmd/mcgo/main_test.go
+  s_b1d061ec182ac5::t_dd4e264add0546 1-96
+internal/server/persistence_integration_test.go
+  s_b1d061ec182ac5::t_03683d17332750 356,376,493
+internal/server/world_setup_external_test.go
+  s_b1d061ec182ac5::t_03683d17332750 1-18
+  s_b1d061ec182ac5::t_c88d6ed4dcb5c1 19-24
+  s_b1d061ec182ac5::t_0ad4cf62f84b16 25-40
+internal/server/integration_test.go
+  s_b1d061ec182ac5::t_03683d17332750 23,29
+internal/client/receiver.go
+  s_b1d061ec182ac5::t_4ca90b68e84fa1 1-100
+internal/server/subscription_test.go
+  s_b1d061ec182ac5::t_03683d17332750 26
+internal/server/publication_test.go
+  s_b1d061ec182ac5::t_ab570a83476132 197
+cmd/mcgo/app_test.go
+  s_b1d061ec182ac5::t_831fd7c2460a68 254-264,268-276,290
+  s_b1d061ec182ac5::t_e76b85354a881c 288
+  s_b1d061ec182ac5::t_b130e5787fc271 265-267,277-287,289,299
+  s_b1d061ec182ac5::t_04711338a71b37 315-317
+internal/client/receiver_test.go
+  s_b1d061ec182ac5::t_53538322a2da03 1-137
+internal/server/shutdown_test.go
+  s_b1d061ec182ac5::t_ab570a83476132 382,601
+internal/server/persistence_test.go
+  s_b1d061ec182ac5::t_ab570a83476132 941,1121
+internal/server/world_setup_test.go
+  s_b1d061ec182ac5::t_ebf76c728f59d8 1-28
+  s_b1d061ec182ac5::t_bdf350c792dd99 29-32
+internal/server/player_test.go
+  s_b1d061ec182ac5::t_ab570a83476132 46,120,260,266,484,496
+internal/archcheck/deps_test.go
+  s_b1d061ec182ac5::t_3306f830d15741 100-124
+  s_b1d061ec182ac5::t_3e51f87fca716f 83-99
+internal/server/attached_test.go
+  s_b1d061ec182ac5::t_ab570a83476132 27
+cmd/mcgo/storage_test.go
+  s_b1d061ec182ac5::t_8c59b97cc06b48 12
+  s_b1d061ec182ac5::t_fd38935e89c2af 58-71,257
+  s_b1d061ec182ac5::t_e76b85354a881c 226,228
+  s_b1d061ec182ac5::t_5c02db31864189 134,206,254-256
+  s_b1d061ec182ac5::t_d616032a6bd2f0 57
+internal/server/tick_test.go
+  s_b1d061ec182ac5::t_03683d17332750 21
+internal/server/acquire_test.go
+  s_b1d061ec182ac5::t_ab570a83476132 93,116,156
+internal/server/generator_test.go
+  s_b1d061ec182ac5::t_03683d17332750 21
+internal/server/player_integration_test.go
+  s_b1d061ec182ac5::t_ab570a83476132 241,537,619
+cmd/mcgo/main.go
+  s_b1d061ec182ac5::t_b130e5787fc271 32-33,40,87-92,128,152,167-169,216
+  s_b1d061ec182ac5::t_ffddbb30aafb69 143-144
+  s_b1d061ec182ac5::t_26c0ed34e15d30 22,34,39,50-51,61-74,84,99,110-116,133-142
+cmd/mcgo/app.go
+  s_b1d061ec182ac5::t_26c0ed34e15d30 33-34
+  s_b1d061ec182ac5::t_221bbe4816fd51 516
+  s_b1d061ec182ac5::t_a2d33f48f94cf2 26,47,49,178-180,202-260,311-318,342,344
+  s_b1d061ec182ac5::t_539e7db9a99412 177
+  s_b1d061ec182ac5::t_e76b85354a881c 81
+  s_b1d061ec182ac5::t_b130e5787fc271 38,69-80,82-84,371,385-387,512,515
+  s_b1d061ec182ac5::t_e4b6e5bb01becc 517-521,531-533,546-548
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.18",
+  "base_commit_sha": "8cab26fd1beff8a319d87cbbf74af81c89522f00",
+  "prompts": {},
+  "sessions": {
+    "s_b1d061ec182ac5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fb3c8-79e9-70c1-8c00-86412dd3809b",
+        "model": "gpt-5.6-terra"
+      },
+      "human_author": null
+    }
+  }
+}
