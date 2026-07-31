@@ -1,0 +1,19 @@
+docs/superpowers/specs/2026-07-31-makefile-readme-design.md
+  s_8dd37b93fe9537::t_10b8eeb34aaa82 1-49
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.18",
+  "base_commit_sha": "f403e14c115cab916a0b443f1fe35809d00cba75",
+  "prompts": {},
+  "sessions": {
+    "s_8dd37b93fe9537": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fb8bf-7470-7993-9813-f80aacac970b",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "chenyang <904852749@qq.com>"
+    }
+  }
+}
