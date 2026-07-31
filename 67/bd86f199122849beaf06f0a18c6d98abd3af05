@@ -1,0 +1,92 @@
+docs/notes/perf-baseline.json
+  s_b1d061ec182ac5::t_5537dde89657de 2-4,7,9-10,13-22,26-32,40-45,53-69
+internal/client/perf.go
+  s_b1d061ec182ac5::t_17307115ab01a9 76-82,136-149
+internal/storage/player_bench_test.go
+  s_b1d061ec182ac5::t_9aae26841c2dbe 1-64,66-74,76-77,79-108
+  s_b1d061ec182ac5::t_38919ba27ffc5b 65,75,78
+cmd/mcgo/main.go
+  s_b1d061ec182ac5::t_cc2c57a8141af0 48,62,66,77-82,89-93
+internal/network/benchmark_test.go
+  s_b1d061ec182ac5::t_719b2bff1fc881 162-173,181-183,199-210,217-219
+  s_b1d061ec182ac5::t_9aae26841c2dbe 1-53,55-85,87-127,133-141,147-161,174-180,184-198,211-216,220-233,236-238,241-278
+  s_b1d061ec182ac5::t_38919ba27ffc5b 234-235
+  s_b1d061ec182ac5::t_3965ff58ed740f 54,86,130-132,144-146
+  s_b1d061ec182ac5::t_71b87e5c0d9f5c 128-129,142-143
+  s_b1d061ec182ac5::t_3b76c08df2a646 239-240
+cmd/mcgo/main_test.go
+  s_b1d061ec182ac5::t_b253b76ff4c93f 96-122
+cmd/perfcheck/main_test.go
+  s_b1d061ec182ac5::t_89eb239e89fb3c 194-247
+  s_b1d061ec182ac5::t_cb54e9135cb4db 104-193
+  s_b1d061ec182ac5::t_a3b677b1e8c7df 63-103
+internal/archcheck/deps_test.go
+  s_b1d061ec182ac5::t_b1b3ecfe088767 100-117
+cmd/perfcheck/main.go
+  s_b1d061ec182ac5::t_d70aa9f740cc8e 106-110,112-123,125-137
+  s_b1d061ec182ac5::t_f73acd4d87e262 51-58,184-199
+  s_b1d061ec182ac5::t_add1b10645811e 13-14,105,111,124,202-225
+  s_b1d061ec182ac5::t_df5f7622ad984f 200,226-227
+  s_b1d061ec182ac5::t_aaeb5e2844711a 201
+.github/workflows/ci.yml
+  s_b1d061ec182ac5::t_b1b3ecfe088767 22-24
+cmd/mcgo/benchmark.go
+  s_b1d061ec182ac5::t_5a5495dc164382 130-132,319-320
+  s_b1d061ec182ac5::t_1e1f8d8025fd5d 399
+  s_b1d061ec182ac5::t_0f418c05c0a077 135-142,186-187,261
+  s_b1d061ec182ac5::t_ee369899502505 6,16,24,26,107-114,133,292-306,331-398
+  s_b1d061ec182ac5::t_f73acd4d87e262 8,10,14,143-185,194-197,199-260,262-284
+  s_b1d061ec182ac5::t_60e29806260da7 118
+  s_b1d061ec182ac5::t_ee5d7144c2814c 31
+internal/client/perf_test.go
+  s_b1d061ec182ac5::t_09247c02a09bba 90,92-93,101-103,109-110,130-135
+internal/server/tcp_integration_test.go
+  s_b1d061ec182ac5::t_9bd6b5c9fc3d60 7-9,333-334,338-346,393-404,420-421,424-480,483-613,621-646,648-700,702-703
+  s_b1d061ec182ac5::t_2c67f611f17ead 86,133-135,145-147,296-298
+  s_b1d061ec182ac5::t_1ae1d46fb05a86 10
+  s_b1d061ec182ac5::t_9c26e1277a7165 6,289,293,295
+  s_b1d061ec182ac5::t_687d7b45b6834e 4,11,14,18,21-85,87-98,106-132,136-144,148-178,180-288,290-292,294,299-332,335-337,347-362
+  s_b1d061ec182ac5::t_a5a0bd88003744 1-3,13,15,19-20,363-392,704
+  s_b1d061ec182ac5::t_11a183cf322f72 647
+  s_b1d061ec182ac5::t_8ef90659ad0728 725-726,732,734-747,750-754,756-760,762-789,812,821,824-828,830-835,874-1001
+  s_b1d061ec182ac5::t_eb0bc12141f3ce 727-731
+  s_b1d061ec182ac5::t_a74151f5aa2966 705-711,724
+  s_b1d061ec182ac5::t_20a24582af1408 179
+  s_b1d061ec182ac5::t_11c2523e000734 733,749,755,761,829,836-873
+  s_b1d061ec182ac5::t_bb0be9b45dce07 5,16-17,481-482,701
+  s_b1d061ec182ac5::t_29c675ea9f021d 99-105,405-419,422-423,614-620
+  s_b1d061ec182ac5::t_a50b5f592a4615 12,712-720,722-723,748,790,800-811,813-814,816,818-820
+  s_b1d061ec182ac5::t_45d88dcee9a403 721,791-799,815,817,822-823
+internal/network/codec.go
+  s_b1d061ec182ac5::t_39ada475b7fcc2 180,188-197
+  s_b1d061ec182ac5::t_1566ba22d5fa41 198-199
+cmd/mcgo/benchmark_v5_test.go
+  s_b1d061ec182ac5::t_89eb239e89fb3c 6,93-229
+  s_b1d061ec182ac5::t_d52cfcb0ad1a5a 7-8,64-92
+  s_b1d061ec182ac5::t_c739e9aecc7fbe 30-31,44-63
+  s_b1d061ec182ac5::t_b253b76ff4c93f 18-19,230-232
+  s_b1d061ec182ac5::t_9692007e4afd40 25,32
+cmd/mcgo/app.go
+  s_b1d061ec182ac5::t_60e29806260da7 65,414-419
+  s_b1d061ec182ac5::t_137039bd99892a 39-64,66-68,483-484
+  s_b1d061ec182ac5::t_cc2c57a8141af0 30-35,288-291,434-482
+docs/notes/perf-baseline.md
+  s_b1d061ec182ac5::t_da605b314ae32b 3,5-14,16-17,19,22-25,28,30-46,48-50,52-54,56-65,68-73,76,79,88-90,92-95,97-99
+  s_b1d061ec182ac5::t_4efa865aabbaa5 74-75,77-78,80-85
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.18",
+  "base_commit_sha": "67bd86f199122849beaf06f0a18c6d98abd3af05",
+  "prompts": {},
+  "sessions": {
+    "s_b1d061ec182ac5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fb3c8-79e9-70c1-8c00-86412dd3809b",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": null
+    }
+  }
+}
