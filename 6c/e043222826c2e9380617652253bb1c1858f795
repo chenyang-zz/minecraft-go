@@ -1,0 +1,31 @@
+internal/server/player_persistence_test.go
+  s_b1d061ec182ac5::t_dd54f305ed171f 414-530
+  s_b1d061ec182ac5::t_2e0a8887d62a23 1471-1501
+  s_b1d061ec182ac5::t_9d6ee9bdcd7b9b 992-1048
+  s_b1d061ec182ac5::t_1c34857878adb8 531-587
+  s_b1d061ec182ac5::t_541e02914140ee 1436-1470
+internal/server/player_persistence.go
+  s_b1d061ec182ac5::t_5a750bb9105d1d 288-291,300-302
+  s_b1d061ec182ac5::t_a27f3e1b59c314 8,28,66,71-73,356-357,373-374,381-383,456-458,461,463,466-479,573-576,578-579,582-585
+  s_b1d061ec182ac5::t_13bde5d833c3bf 332-336
+internal/server/player_save_scheduler.go
+  s_b1d061ec182ac5::t_4d5705b73e9089 1-79
+internal/server/player_save_scheduler_test.go
+  s_b1d061ec182ac5::t_49e9fbb89c7569 1-213
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.19",
+  "base_commit_sha": "6ce043222826c2e9380617652253bb1c1858f795",
+  "prompts": {},
+  "sessions": {
+    "s_b1d061ec182ac5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fb3c8-79e9-70c1-8c00-86412dd3809b",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "chenyang <904852749@qq.com>"
+    }
+  }
+}
