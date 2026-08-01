@@ -1,0 +1,54 @@
+internal/network/message_test.go
+  s_b1d061ec182ac5::t_1f1faac5f0d750 57-59,63
+cmd/mcgod/main.go
+  s_b1d061ec182ac5::t_2bbc343ee39e83 103
+internal/network/codec_fuzz_test.go
+  s_b1d061ec182ac5::t_e5a094c4b75221 14-19
+  s_b1d061ec182ac5::t_0fc17dbb4d460b 20-23
+  s_b1d061ec182ac5::t_3df6a17647b83d 6
+  s_b1d061ec182ac5::t_1ab0e6ea75bb6e 24-25
+internal/network/codec_test.go
+  s_b1d061ec182ac5::t_cd70e7163b6498 159-160,169-178
+  s_b1d061ec182ac5::t_2bbc343ee39e83 427-435
+  s_b1d061ec182ac5::t_1f1faac5f0d750 7,25,58-59,88-110,121-158,161-168,179-180,186,193
+  s_b1d061ec182ac5::t_f2d8401fcbe984 111-120
+internal/network/registry_test.go
+  s_b1d061ec182ac5::t_1f1faac5f0d750 35-57
+  s_b1d061ec182ac5::t_3df6a17647b83d 62
+  s_b1d061ec182ac5::t_2bbc343ee39e83 3-6
+internal/network/tcp_test.go
+  s_b1d061ec182ac5::t_3df6a17647b83d 69,134
+internal/network/registry.go
+  s_b1d061ec182ac5::t_2bbc343ee39e83 90-95,134-139
+internal/network/packet_test.go
+  s_b1d061ec182ac5::t_3df6a17647b83d 144
+  s_b1d061ec182ac5::t_1f1faac5f0d750 77-78,93
+internal/network/message.go
+  s_b1d061ec182ac5::t_2bbc343ee39e83 5,7,130-202,254-262
+internal/network/codec.go
+  s_b1d061ec182ac5::t_2bbc343ee39e83 12-16,289-313,327-329,446-483,502-549
+  s_b1d061ec182ac5::t_272d2ef616de46 193-195,197
+  s_b1d061ec182ac5::t_9c730936f9dd98 550-551
+internal/network/login_test.go
+  s_b1d061ec182ac5::t_cd70e7163b6498 89-99,553-570
+internal/network/packet.go
+  s_b1d061ec182ac5::t_2bbc343ee39e83 10-11,80,224-229,245
+cmd/mcgod/main_test.go
+  s_b1d061ec182ac5::t_1f1faac5f0d750 73
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.19",
+  "base_commit_sha": "c4c393d2d1371ad3bb1a4a7887ac2c8c539bff32",
+  "prompts": {},
+  "sessions": {
+    "s_b1d061ec182ac5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fb3c8-79e9-70c1-8c00-86412dd3809b",
+        "model": "gpt-5.6-terra"
+      },
+      "human_author": "chenyang <904852749@qq.com>"
+    }
+  }
+}
