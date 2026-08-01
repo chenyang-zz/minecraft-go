@@ -1,0 +1,28 @@
+internal/gfx/gfx.go
+  s_b1d061ec182ac5::t_cf452f13da1971 99-100,103-110,265-267,316-318
+internal/gfx/wgpu.go
+  s_b1d061ec182ac5::t_cf452f13da1971 126-127,148-149,154-175,512,537,627-633,946-952,976-994,999-1002,1007,1010,1012-1013,1015,1019-1022,1024
+  s_b1d061ec182ac5::t_d39b73718838df 1023,1025
+internal/gfx/texture_region_test.go
+  s_b1d061ec182ac5::t_705d4176ac36b8 32-45
+  s_b1d061ec182ac5::t_bac2b07583406f 1-5,7-31,46-113,115-119
+  s_b1d061ec182ac5::t_17aa14195472c4 6,114
+internal/gfx/wgpu_test.go
+  s_b1d061ec182ac5::t_bac2b07583406f 1-45
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.19",
+  "base_commit_sha": "ebfed74ac9bb4d988f7bb8018add4cfeef88c516",
+  "prompts": {},
+  "sessions": {
+    "s_b1d061ec182ac5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fb3c8-79e9-70c1-8c00-86412dd3809b",
+        "model": "gpt-5.6-terra"
+      },
+      "human_author": "chenyang <904852749@qq.com>"
+    }
+  }
+}
