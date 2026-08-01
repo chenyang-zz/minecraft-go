@@ -1,0 +1,30 @@
+go.mod
+  s_b1d061ec182ac5::t_113c3462fbf0c7 11,21
+internal/render/font_atlas_test.go
+  s_b1d061ec182ac5::t_7a19b495f91cd2 73,171-193,248-296,326-335,337-344,360-366,438-442,450,454-457,499-503,512-516,520
+  s_b1d061ec182ac5::t_ace8f68c86d5bd 1-72,74-170,194-247,297-325,336,345-359,367-437,443-449,451-453,458-498,504-511,517-519,521-547
+  s_b1d061ec182ac5::t_0b293a67880a10 548
+go.sum
+  s_b1d061ec182ac5::t_4d555529e4722c 27-28,31-32
+internal/render/assets/NotoSansCJKsc-Regular.provenance.json
+  s_b1d061ec182ac5::t_b96b8e804d8f06 1-17
+internal/render/font_atlas.go
+  s_b1d061ec182ac5::t_b96b8e804d8f06 1-63,65-108,110-298,300,302-322,324-355
+  s_b1d061ec182ac5::t_f36ce71b3eb3e2 64,109,299,301,323
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.19",
+  "base_commit_sha": "8cc2d90843c4eb7793f0fc13d6b0b06d44d50ffe",
+  "prompts": {},
+  "sessions": {
+    "s_b1d061ec182ac5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fb3c8-79e9-70c1-8c00-86412dd3809b",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": null
+    }
+  }
+}
