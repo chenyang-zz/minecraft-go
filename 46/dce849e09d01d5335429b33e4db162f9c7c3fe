@@ -1,0 +1,43 @@
+internal/server/host.go
+  s_b1d061ec182ac5::t_b254c289f75d81 264-266
+internal/server/server.go
+  s_b1d061ec182ac5::t_b254c289f75d81 29,90
+internal/server/session_identity_test.go
+  s_b1d061ec182ac5::t_4161ec292abe4f 1-136,146-151,153-154
+  s_b1d061ec182ac5::t_3ddbe36db4eb83 137-145,152
+internal/server/session.go
+  s_b1d061ec182ac5::t_54c1181c491ff5 33-34
+  s_b1d061ec182ac5::t_bbd02d1875a675 369
+  s_b1d061ec182ac5::t_b254c289f75d81 35-38,104-114,149-150,358,363-366,382,400-402
+internal/server/player_test.go
+  s_b1d061ec182ac5::t_164ed9ec9269f3 75
+internal/server/session_registry_test.go
+  s_b1d061ec182ac5::t_3ddbe36db4eb83 456-457,527-529,533-536,540,582,607,636
+  s_b1d061ec182ac5::t_1ebf768231c153 22,33,53-60,67,91,155-156,212,245,262,290,318,322,364,368,385,389,419
+  s_b1d061ec182ac5::t_a5f3034d18e651 71-76
+internal/server/world_setup_test.go
+  s_b1d061ec182ac5::t_d282e0ceceb83d 18-23
+internal/server/world_setup_external_test.go
+  s_b1d061ec182ac5::t_c16603307f3cdc 67
+  s_b1d061ec182ac5::t_d282e0ceceb83d 4-6,21-25,43-47,52-66
+internal/server/heartbeat_test.go
+  s_b1d061ec182ac5::t_164ed9ec9269f3 18,55,72,113,165,198,207
+internal/server/attached_external_test.go
+  s_b1d061ec182ac5::t_d282e0ceceb83d 31-35,39
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.19",
+  "base_commit_sha": "46dce849e09d01d5335429b33e4db162f9c7c3fe",
+  "prompts": {},
+  "sessions": {
+    "s_b1d061ec182ac5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fb3c8-79e9-70c1-8c00-86412dd3809b",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": null
+    }
+  }
+}
