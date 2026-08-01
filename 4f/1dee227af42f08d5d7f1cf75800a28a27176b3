@@ -1,0 +1,28 @@
+internal/render/font_atlas.go
+  s_b1d061ec182ac5::t_b96b8e804d8f06 1-350
+internal/render/assets/NotoSansCJKsc-Regular.provenance.json
+  s_b1d061ec182ac5::t_b96b8e804d8f06 1-17
+internal/render/font_atlas_test.go
+  s_b1d061ec182ac5::t_ace8f68c86d5bd 1-448
+  s_b1d061ec182ac5::t_0b293a67880a10 449
+go.mod
+  s_b1d061ec182ac5::t_113c3462fbf0c7 11,21
+go.sum
+  s_b1d061ec182ac5::t_4d555529e4722c 27-28,31-32
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.19",
+  "base_commit_sha": "4f1dee227af42f08d5d7f1cf75800a28a27176b3",
+  "prompts": {},
+  "sessions": {
+    "s_b1d061ec182ac5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fb3c8-79e9-70c1-8c00-86412dd3809b",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "chenyang <904852749@qq.com>"
+    }
+  }
+}
