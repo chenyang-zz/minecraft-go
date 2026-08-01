@@ -1,0 +1,24 @@
+internal/client/remote_players.go
+  s_b1d061ec182ac5::t_7a92271bfa3288 35-36,107-115,155-161
+  s_b1d061ec182ac5::t_be77259f573cb0 9
+internal/client/remote_interpolation.go
+  s_b1d061ec182ac5::t_de58663f28e96d 1-148
+internal/client/remote_interpolation_test.go
+  s_b1d061ec182ac5::t_40d516b86bf133 1-274
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.19",
+  "base_commit_sha": "b80058eeaadfbd5ddb3ffab399dbf258f60c012c",
+  "prompts": {},
+  "sessions": {
+    "s_b1d061ec182ac5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fb3c8-79e9-70c1-8c00-86412dd3809b",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "chenyang <904852749@qq.com>"
+    }
+  }
+}
