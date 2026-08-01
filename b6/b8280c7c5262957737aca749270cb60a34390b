@@ -1,0 +1,58 @@
+internal/network/registry.go
+  s_b1d061ec182ac5::t_2bbc343ee39e83 90-95,134-139
+cmd/mcgod/main.go
+  s_b1d061ec182ac5::t_2bbc343ee39e83 103
+internal/network/codec.go
+  s_b1d061ec182ac5::t_2bbc343ee39e83 12-16,289-302,304-313,327-329,446-483,502-505,507,509-549
+  s_b1d061ec182ac5::t_223e0de9386a53 303,506,508
+  s_b1d061ec182ac5::t_8def15135a97ae 193,195
+  s_b1d061ec182ac5::t_9c730936f9dd98 550-551
+internal/network/codec_test.go
+  s_b1d061ec182ac5::t_cd70e7163b6498 149-150,159-160,168-175
+  s_b1d061ec182ac5::t_1f1faac5f0d750 7,25,58-59,88-148,151-158,176-177,183,190
+  s_b1d061ec182ac5::t_2bbc343ee39e83 424-432
+  s_b1d061ec182ac5::t_eb31048de33352 161-167
+internal/network/registry_test.go
+  s_b1d061ec182ac5::t_2bbc343ee39e83 3-6
+  s_b1d061ec182ac5::t_1f1faac5f0d750 35-57
+  s_b1d061ec182ac5::t_3df6a17647b83d 62
+internal/network/tcp_test.go
+  s_b1d061ec182ac5::t_3df6a17647b83d 69,134
+internal/network/codec_fuzz_test.go
+  s_b1d061ec182ac5::t_1ab0e6ea75bb6e 23-24
+  s_b1d061ec182ac5::t_8def15135a97ae 8,15,18-22
+  s_b1d061ec182ac5::t_2049b8989219f0 16
+  s_b1d061ec182ac5::t_7aaf1222e65ad8 25-26
+  s_b1d061ec182ac5::t_3df6a17647b83d 6
+  s_b1d061ec182ac5::t_e5a094c4b75221 17
+internal/network/login_test.go
+  s_b1d061ec182ac5::t_8f6785b7a0ed6b 7,98-144
+  s_b1d061ec182ac5::t_cd70e7163b6498 90-97,145-147,601-618
+internal/network/message_test.go
+  s_b1d061ec182ac5::t_1f1faac5f0d750 57-59,63
+cmd/mcgod/main_test.go
+  s_b1d061ec182ac5::t_1f1faac5f0d750 73
+internal/network/message.go
+  s_b1d061ec182ac5::t_2bbc343ee39e83 5,7,130-202,254-262
+internal/network/packet_test.go
+  s_b1d061ec182ac5::t_1f1faac5f0d750 77-78,93
+  s_b1d061ec182ac5::t_3df6a17647b83d 144
+internal/network/packet.go
+  s_b1d061ec182ac5::t_2bbc343ee39e83 10-11,80,224-229,245
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.19",
+  "base_commit_sha": "b6b8280c7c5262957737aca749270cb60a34390b",
+  "prompts": {},
+  "sessions": {
+    "s_b1d061ec182ac5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fb3c8-79e9-70c1-8c00-86412dd3809b",
+        "model": "gpt-5.6-terra"
+      },
+      "human_author": null
+    }
+  }
+}
