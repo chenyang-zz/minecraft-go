@@ -1,0 +1,34 @@
+internal/gfx/wgpu.go
+  s_b1d061ec182ac5::t_0de73a57b1caae 1016
+  s_b1d061ec182ac5::t_0c44f41fb8420a 994
+  s_b1d061ec182ac5::t_40c8bb6fb01c93 634,949,1005-1009
+  s_b1d061ec182ac5::t_d39b73718838df 1029,1031
+  s_b1d061ec182ac5::t_cf452f13da1971 126-127,148-149,154-175,512,537,978,980-993,995-996,1001-1004,1013,1018-1019,1021,1025-1028,1030
+  s_b1d061ec182ac5::t_a039d881b38b3a 627-633,947-948,950-954
+  s_b1d061ec182ac5::t_ce6607385f7096 979
+internal/gfx/gfx.go
+  s_b1d061ec182ac5::t_cf452f13da1971 99-100,103-110,265-267,316-318
+internal/gfx/wgpu_test.go
+  s_b1d061ec182ac5::t_bac2b07583406f 1-45
+internal/gfx/texture_region_test.go
+  s_b1d061ec182ac5::t_c5885f87827dc3 7,91-97,99-153,164-178
+  s_b1d061ec182ac5::t_17aa14195472c4 6,188
+  s_b1d061ec182ac5::t_705d4176ac36b8 33-46
+  s_b1d061ec182ac5::t_bac2b07583406f 1-5,8-32,47-90,98,154-163,179-187,189-193
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.19",
+  "base_commit_sha": "59f226e1d06e3fa16583b7a4c36c580af05b211d",
+  "prompts": {},
+  "sessions": {
+    "s_b1d061ec182ac5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fb3c8-79e9-70c1-8c00-86412dd3809b",
+        "model": "gpt-5.6-terra"
+      },
+      "human_author": null
+    }
+  }
+}
