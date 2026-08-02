@@ -1,0 +1,36 @@
+internal/client/mesher_ready_queue.go
+  s_b1d061ec182ac5::t_efab1d636205b5 71-72,74
+  s_b1d061ec182ac5::t_fb8e54dda51d5e 1-23,26-70,73,75
+  s_b1d061ec182ac5::t_c023745256865c 24-25
+internal/client/mesher_ready_queue_test.go
+  s_b1d061ec182ac5::t_d2621f2108764f 1-63
+internal/client/mesher.go
+  s_b1d061ec182ac5::t_fec423845c5d53 156-159,161
+  s_b1d061ec182ac5::t_be3db00d72c76a 166-167
+  s_b1d061ec182ac5::t_02c088c5bd3d5d 66,92,137,164-165,168,185-192,207,325-326,329-334,336-340,401-417,424
+  s_b1d061ec182ac5::t_77a9aa5bd9ed6a 379-388
+internal/client/mesher_test.go
+  s_b1d061ec182ac5::t_4aa12e421faf5a 123-124,137-139
+internal/client/mesher_backpressure_test.go
+  s_b1d061ec182ac5::t_02c088c5bd3d5d 237
+  s_b1d061ec182ac5::t_a5fc62ca0d4624 167-203
+  s_b1d061ec182ac5::t_1027a7684f63b5 4,6,10,40-42,63-166,204-226
+  s_b1d061ec182ac5::t_28be5222a61935 43-62
+  s_b1d061ec182ac5::t_4e67d9dae451af 1-3,5,7-9,11-39,227-236,238-254
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.20",
+  "base_commit_sha": "aeaefc0ee28b668949ec7dc92aa081131cfe9873",
+  "prompts": {},
+  "sessions": {
+    "s_b1d061ec182ac5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fb3c8-79e9-70c1-8c00-86412dd3809b",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "chenyang <904852749@qq.com>"
+    }
+  }
+}
