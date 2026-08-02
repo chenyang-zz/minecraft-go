@@ -1,0 +1,25 @@
+internal/render/shader/name_tag.wgsl
+  s_b1d061ec182ac5::t_c9ebc3b0e66ad9 1-80
+internal/render/name_tag_test.go
+  s_b1d061ec182ac5::t_9fd83aa24ecd21 190,228
+  s_b1d061ec182ac5::t_5e238638df6405 1-189,191-227,229-508
+internal/render/name_tag.go
+  s_b1d061ec182ac5::t_c9ebc3b0e66ad9 1-51,57-59,64-84,86-114,116-162,164-198,200-247,249-328,331-370
+  s_b1d061ec182ac5::t_c3276db60a891f 52-56,60-63,85,115,163,199,248,329-330
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.20",
+  "base_commit_sha": "8b93a0443e172bbf080b9299056d98177032cc2d",
+  "prompts": {},
+  "sessions": {
+    "s_b1d061ec182ac5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fb3c8-79e9-70c1-8c00-86412dd3809b",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "chenyang <904852749@qq.com>"
+    }
+  }
+}
