@@ -1,0 +1,25 @@
+internal/server/multiplayer_tcp_integration_test.go
+  s_b1d061ec182ac5::t_62ff7a72b5beb0 1-4,10-12,16-18,25,41,43-45,48-49,52-64,69-73,75-93,95-97,102-112,114-116,332,492
+  s_b1d061ec182ac5::t_aed1c95794a7dc 42,219
+  s_b1d061ec182ac5::t_9bd9bd31556695 74
+  s_b1d061ec182ac5::t_6ba4df8f3f60c5 100,113,367-370
+  s_b1d061ec182ac5::t_01ea176d0906e5 216
+  s_b1d061ec182ac5::t_cc037dd3b193fe 5-9,13-15,19-24,26-40,46-47,50-51,65-68,94,98-99,101,117-215,217-218,220-331,333-366,371-408,410-491
+  s_b1d061ec182ac5::t_3e5f5e39b31599 409
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.20",
+  "base_commit_sha": "6c35ec0c3d516fc1b5d384024ef4ea53ae5ba4d5",
+  "prompts": {},
+  "sessions": {
+    "s_b1d061ec182ac5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fb3c8-79e9-70c1-8c00-86412dd3809b",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "chenyang <904852749@qq.com>"
+    }
+  }
+}
