@@ -1,0 +1,75 @@
+AGENTS.md
+  s_b1d061ec182ac5::t_d1e393aaa8b2ec 4,45-116
+README.md
+  s_b1d061ec182ac5::t_d1e393aaa8b2ec 5,84,89,94-96,111,114-220
+internal/server/tcp_integration_test.go
+  s_b1d061ec182ac5::t_d1e393aaa8b2ec 185-191,239-245,468-470,495,563,580
+  s_b1d061ec182ac5::t_e5f60bdf6e23e3 452,457,462
+  s_b1d061ec182ac5::t_5c0dbd62ca0f40 246-247
+.claude/commands/opsx/apply.md
+  s_b1d061ec182ac5::t_fab6ecb68c6f84 1-181
+.claude/commands/opsx/archive.md
+  s_b1d061ec182ac5::t_445aadce723330 1-223
+.claude/commands/opsx/explore.md
+  s_b1d061ec182ac5::t_caa55bc7516b5b 1-181
+.claude/commands/opsx/propose.md
+  s_b1d061ec182ac5::t_91b4e2aa36457a 1-119
+.claude/commands/opsx/sync.md
+  s_b1d061ec182ac5::t_1e8eba207d9483 1-219
+.claude/commands/opsx/update.md
+  s_b1d061ec182ac5::t_295cd0cd765f7b 1-86
+.claude/settings.json
+  s_b1d061ec182ac5::t_9cc44e324d0d70 1-43
+.claude/skills/openspec-apply-change/SKILL.md
+  s_b1d061ec182ac5::t_13a9908d640d75 1-185
+.claude/skills/openspec-archive-change/SKILL.md
+  s_b1d061ec182ac5::t_e5911b50e7263c 1-180
+.claude/skills/openspec-explore/SKILL.md
+  s_b1d061ec182ac5::t_5186d58e8380ff 1-296
+.claude/skills/openspec-propose/SKILL.md
+  s_b1d061ec182ac5::t_50d9007d94f112 1-123
+.claude/skills/openspec-sync-specs/SKILL.md
+  s_b1d061ec182ac5::t_6ed7877fde6e5a 1-223
+.claude/skills/openspec-update-change/SKILL.md
+  s_b1d061ec182ac5::t_09e19ff1d1df0c 1-90
+.codex/hooks.json
+  s_b1d061ec182ac5::t_997329246edbfe 1-43
+.codex/skills/openspec-apply-change/SKILL.md
+  s_b1d061ec182ac5::t_29f6b10eadc2c7 1-185
+.codex/skills/openspec-archive-change/SKILL.md
+  s_b1d061ec182ac5::t_904c778d26870c 1-180
+.codex/skills/openspec-explore/SKILL.md
+  s_b1d061ec182ac5::t_bc0d99e36c34d2 1-296
+.codex/skills/openspec-propose/SKILL.md
+  s_b1d061ec182ac5::t_01cd34daf3f110 1-123
+.codex/skills/openspec-sync-specs/SKILL.md
+  s_b1d061ec182ac5::t_97e786ba7db6c9 1-223
+.codex/skills/openspec-update-change/SKILL.md
+  s_b1d061ec182ac5::t_7fba497b8ffbac 1-90
+.github/workflows/ci.yml
+  s_b1d061ec182ac5::t_c633d3dd2dd628 15-23
+docs/openspec.md
+  s_b1d061ec182ac5::t_637974d57df20c 1-144
+openspec/config.yaml
+  s_b1d061ec182ac5::t_d871f366755789 1-43
+scripts/agent-hooks/guard.mjs
+  s_b1d061ec182ac5::t_5e50ef64761f66 1-411
+scripts/agent-hooks/guard.test.mjs
+  s_b1d061ec182ac5::t_61a2d1d2ccf1db 1-124
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.20",
+  "base_commit_sha": "f72c7c97b9193ca34ced9fa5cd2bb5ba99fcc99d",
+  "prompts": {},
+  "sessions": {
+    "s_b1d061ec182ac5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fb3c8-79e9-70c1-8c00-86412dd3809b",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "chenyang <904852749@qq.com>"
+    }
+  }
+}
