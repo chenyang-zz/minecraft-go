@@ -1,0 +1,33 @@
+.claude/skills/gitnexus/gitnexus-cli/SKILL.md
+  s_b1d061ec182ac5::t_1ea87bc98a99a7 1-86
+.claude/skills/gitnexus/gitnexus-debugging/SKILL.md
+  s_b1d061ec182ac5::t_927259a46370d5 1-101
+.claude/skills/gitnexus/gitnexus-exploring/SKILL.md
+  s_b1d061ec182ac5::t_4b9e291bfd7760 1-78
+.claude/skills/gitnexus/gitnexus-guide/SKILL.md
+  s_b1d061ec182ac5::t_f1b18780caa16c 1-138
+.claude/skills/gitnexus/gitnexus-impact-analysis/SKILL.md
+  s_b1d061ec182ac5::t_882b742193013a 1-97
+.claude/skills/gitnexus/gitnexus-refactoring/SKILL.md
+  s_b1d061ec182ac5::t_1e2c55858ec36e 1-121
+AGENTS.md
+  s_b1d061ec182ac5::t_42da3123a61974 1-44
+CLAUDE.md
+  s_b1d061ec182ac5::t_ce240437325a59 1-44
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.20",
+  "base_commit_sha": "1856b375a5f0e04b8ab5d0d4a30f1f9d48caae43",
+  "prompts": {},
+  "sessions": {
+    "s_b1d061ec182ac5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fb3c8-79e9-70c1-8c00-86412dd3809b",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "chenyang <904852749@qq.com>"
+    }
+  }
+}
