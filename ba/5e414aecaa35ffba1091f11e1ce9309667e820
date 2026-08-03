@@ -1,0 +1,62 @@
+cmd/mcgo/benchmark_v6_test.go
+  s_b1d061ec182ac5::t_bbc0e46a490f8b 163,188-192
+  s_b1d061ec182ac5::t_b526455ae3af92 166,186-187,193-195,208
+  s_b1d061ec182ac5::t_96c2742d14c45e 242-277,282-288,290,295-296,299,302-304,353-354
+  s_b1d061ec182ac5::t_fc328180736230 241,278-281,289,291-294,297-298,300-301
+  s_b1d061ec182ac5::t_76271dd2827d1f 11,18,22-50,185,305-352
+  s_b1d061ec182ac5::t_d3f7e03f315e96 355
+docs/superpowers/plans/2026-08-01-m3c-multiplayer-sync.md
+  s_b1d061ec182ac5::t_695f9f36e2b230 1566-1567
+  s_b1d061ec182ac5::t_3bb34094ae30a9 1631-1648,1651,1654,1669,1679,1718
+  s_b1d061ec182ac5::t_6a1f26c98ee4a7 1704,1708,1711,1714-1715
+Makefile
+  s_b1d061ec182ac5::t_b76051501af595 35
+  s_b1d061ec182ac5::t_ac66330b39e5cd 8,16-18,33-34,36-43
+  s_b1d061ec182ac5::t_99cb07aaf8a60d 44
+cmd/mcgo/multiplayer_benchmark.go
+  s_b1d061ec182ac5::t_cde08ebd0c3eaa 275,279
+  s_b1d061ec182ac5::t_7a33d8dcd22cce 357-358,411,413-414,445-446
+  s_b1d061ec182ac5::t_69cad1360b0f27 376-381,449
+  s_b1d061ec182ac5::t_12a279cbc50862 405
+  s_b1d061ec182ac5::t_9f8125d32a580e 382,384-398,415-418,420-421
+  s_b1d061ec182ac5::t_b549f5335bb0e2 400-404,406-409
+  s_b1d061ec182ac5::t_ebe364685ffa30 353-356,359-375,399,410,427,431,447-448
+cmd/perfcheck/main_test.go
+  s_b1d061ec182ac5::t_f136220deff4b8 248-266,673-676
+  s_b1d061ec182ac5::t_a9c235cb4ab893 247
+.github/workflows/ci.yml
+  s_b1d061ec182ac5::t_ac66330b39e5cd 25,27,39-41
+  s_b1d061ec182ac5::t_b76051501af595 26
+cmd/mcgo/multiplayer_probe_epoch.go
+  s_b1d061ec182ac5::t_f2b4a5540a5ef1 6-7,34-52,60,72,79,86-87,90,99-130,147,150,152,158-174
+cmd/perfcheck/main.go
+  s_b1d061ec182ac5::t_84bbd86d5f1f8a 9,96-101,302-316
+  s_b1d061ec182ac5::t_5b3470969b7010 317-318
+cmd/mcgo/multiplayer_probe_epoch_test.go
+  s_b1d061ec182ac5::t_76271dd2827d1f 6,11-29,49-51,81,121,128-154,156-157
+  s_b1d061ec182ac5::t_24778046d6c810 155
+docs/superpowers/plans/2026-08-02-m3c-scenario-upgrade-policy.md
+  s_b1d061ec182ac5::t_281b2880179223 5,7,16,25-44,48,71,140,182,195,220,243,421
+  s_b1d061ec182ac5::t_14647366737430 1-4,6,8-15,17-24,45-47,49-70,72-77,80-90,94-139,141-146,148-181,183-194,196-219,221-242,244-263,265-284,287-306,308-313,315-420,422-439,441-449,451-457,459-462,475-504,515,517-531,533-546,548-551,553-612
+  s_b1d061ec182ac5::t_0f2dee7cd13059 147
+  s_b1d061ec182ac5::t_fd0acad4af5159 264,505-514,516,552
+  s_b1d061ec182ac5::t_695f9f36e2b230 285-286
+  s_b1d061ec182ac5::t_ded1d51d68e429 78-79,91-93,458,532,547
+  s_b1d061ec182ac5::t_f2f017b361b0ef 307,314,440,450,463-474
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.20",
+  "base_commit_sha": "ba5e414aecaa35ffba1091f11e1ce9309667e820",
+  "prompts": {},
+  "sessions": {
+    "s_b1d061ec182ac5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fb3c8-79e9-70c1-8c00-86412dd3809b",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "chenyang <904852749@qq.com>"
+    }
+  }
+}
