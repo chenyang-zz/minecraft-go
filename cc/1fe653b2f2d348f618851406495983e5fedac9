@@ -1,0 +1,31 @@
+openspec/changes/m4i-authoritative-celestial-sky/design.md
+  s_663cfd4efb4df4::t_4514110bf59681 1-98
+openspec/changes/m4i-authoritative-celestial-sky/specs/bounded-benchmark-workload/spec.md
+  s_663cfd4efb4df4::t_4514110bf59681 1-60
+openspec/changes/m4i-authoritative-celestial-sky/specs/celestial-sky-presentation/spec.md
+  s_663cfd4efb4df4::t_4514110bf59681 1-73
+openspec/changes/m4i-authoritative-celestial-sky/specs/hardware-performance-baselines/spec.md
+  s_663cfd4efb4df4::t_4514110bf59681 1-90
+openspec/changes/m4i-authoritative-celestial-sky/.openspec.yaml
+  s_663cfd4efb4df4::t_4514110bf59681 1-2
+openspec/changes/m4i-authoritative-celestial-sky/tasks.md
+  s_663cfd4efb4df4::t_4514110bf59681 1-43
+openspec/changes/m4i-authoritative-celestial-sky/proposal.md
+  s_663cfd4efb4df4::t_4514110bf59681 1-30
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.21",
+  "base_commit_sha": "cc1fe653b2f2d348f618851406495983e5fedac9",
+  "prompts": {},
+  "sessions": {
+    "s_663cfd4efb4df4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fd1e3-5b75-7723-881d-d3ab5fd698a7",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "chenyang <904852749@qq.com>"
+    }
+  }
+}
