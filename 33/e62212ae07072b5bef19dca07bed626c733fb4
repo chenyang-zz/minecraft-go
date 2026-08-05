@@ -1,0 +1,28 @@
+cmd/mcgo/app_test.go
+  s_4ea74a70fac487::t_d82a8e33f7a55c 500,506
+  s_4ea74a70fac487::t_c9a1badc1b5f1e 2054-2071
+cmd/mcgo/benchmark_v6_test.go
+  s_4ea74a70fac487::t_37f87e00fa9bd8 8,10
+  s_4ea74a70fac487::t_d5a80ca0231ff1 22,28-30
+  s_4ea74a70fac487::t_926d694bd4121d 661-681
+  s_4ea74a70fac487::t_f33ca0dd8f4098 31
+openspec/changes/m4i-authoritative-celestial-sky/tasks.md
+  s_4ea74a70fac487::t_8d141a6b63ff18 37-38
+  s_4ea74a70fac487::t_d4f5efd892f685 19-20,24-26,30-32
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.21",
+  "base_commit_sha": "33e62212ae07072b5bef19dca07bed626c733fb4",
+  "prompts": {},
+  "sessions": {
+    "s_4ea74a70fac487": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "84c8650d-e806-4f67-bded-c30638f1c46a",
+        "model": "deepseek-v4-flash"
+      },
+      "human_author": "chenyang <904852749@qq.com>"
+    }
+  }
+}
