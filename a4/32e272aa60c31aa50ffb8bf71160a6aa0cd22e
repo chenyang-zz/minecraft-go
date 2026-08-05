@@ -1,0 +1,31 @@
+cmd/mcgo/app_test.go
+  s_4ea74a70fac487::t_aacc246126851c 575,581-591
+  s_4ea74a70fac487::t_4a03fa7a72151f 566
+  s_4ea74a70fac487::t_875b0eb538f4b7 2063-2064,2080-2084,2088-2089
+  s_4ea74a70fac487::t_82d22b62a72866 2068-2079
+  s_4ea74a70fac487::t_bfc42b48ac2ce7 427
+  s_4ea74a70fac487::t_9967083e38a3e8 2090-2103,2106-2120,2122-2135
+cmd/mcgo/benchmark_v6_test.go
+  s_4ea74a70fac487::t_b2d7dbb648a73c 662,668,692
+  s_4ea74a70fac487::t_0d39a1b0178153 673-684,686-691
+cmd/mcgo/app.go
+  s_4ea74a70fac487::t_e2960b1a002904 947-949
+  s_4ea74a70fac487::t_e8e1e08b9a7bdf 64-76,79
+  s_4ea74a70fac487::t_d0a6ff35cb5025 77-78
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.21",
+  "base_commit_sha": "a432e272aa60c31aa50ffb8bf71160a6aa0cd22e",
+  "prompts": {},
+  "sessions": {
+    "s_4ea74a70fac487": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "84c8650d-e806-4f67-bded-c30638f1c46a",
+        "model": "deepseek-v4-flash"
+      },
+      "human_author": "chenyang <904852749@qq.com>"
+    }
+  }
+}
