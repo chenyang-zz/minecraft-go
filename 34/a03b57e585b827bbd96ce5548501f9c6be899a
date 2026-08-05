@@ -1,0 +1,21 @@
+openspec/changes/m4i-authoritative-celestial-sky/tasks.md
+  s_663cfd4efb4df4::t_cd50c7ffc74d3b 42
+openspec/changes/m4i-authoritative-celestial-sky/design.md
+  s_663cfd4efb4df4::t_cd50c7ffc74d3b 79
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.21",
+  "base_commit_sha": "34a03b57e585b827bbd96ce5548501f9c6be899a",
+  "prompts": {},
+  "sessions": {
+    "s_663cfd4efb4df4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fd1e3-5b75-7723-881d-d3ab5fd698a7",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "chenyang <904852749@qq.com>"
+    }
+  }
+}
