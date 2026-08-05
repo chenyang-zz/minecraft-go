@@ -1,0 +1,28 @@
+internal/render/daylight_test.go
+  s_663cfd4efb4df4::t_98ac8b4cae9e7d 102-103,110-119,121-145
+  s_663cfd4efb4df4::t_98ece99c038bb9 21-24,104-109,120
+internal/render/daylight.go
+  s_663cfd4efb4df4::t_98ece99c038bb9 20-25,35-36,40-43,45-49
+openspec/changes/m4i-authoritative-celestial-sky/tasks.md
+  s_663cfd4efb4df4::t_c52ae4d80ff92c 8-9
+cmd/mcgo/app_test.go
+  s_663cfd4efb4df4::t_b0100ecfdf77f9 1563-1564,1577-1599,1601-1655,1657-1679,1681-1685
+  s_663cfd4efb4df4::t_98ac8b4cae9e7d 1550-1561,1565-1576,1656,1680,1686-1687
+  s_663cfd4efb4df4::t_98ece99c038bb9 1562,1600
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.21",
+  "base_commit_sha": "df3388776ee98de37dc6759a6fb678420443d01c",
+  "prompts": {},
+  "sessions": {
+    "s_663cfd4efb4df4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fd1e3-5b75-7723-881d-d3ab5fd698a7",
+        "model": "gpt-5.6-terra"
+      },
+      "human_author": "chenyang <904852749@qq.com>"
+    }
+  }
+}
