@@ -1,0 +1,52 @@
+cmd/mcgo/app.go
+  s_4ea74a70fac487::t_a683efdb1db87e 940-941,943-944,946-952,959,972,983
+cmd/mcgo/benchmark_v5_test.go
+  s_4ea74a70fac487::t_fb11ae498db09c 18-20
+cmd/mcgo/benchmark.go
+  s_4ea74a70fac487::t_cbf83661bf78e1 95
+  s_4ea74a70fac487::t_23821022611423 33
+cmd/gfxspike/main.go
+  s_4ea74a70fac487::t_af384edd8ef8f7 128-138
+cmd/mcgo/benchmark_v6_test.go
+  s_4ea74a70fac487::t_15f78c34c5d50c 54-56
+  s_4ea74a70fac487::t_9e4488dbd2ad39 639-653
+cmd/perfcheck/main.go
+  s_4ea74a70fac487::t_83cad2c988b639 66-69
+  s_4ea74a70fac487::t_fdce3e65765d6a 20
+README.md
+  s_4ea74a70fac487::t_2f114df20295ce 152
+  s_4ea74a70fac487::t_8bb1be7c7f0fd1 143
+docs/notes/perf-baseline.md
+  s_4ea74a70fac487::t_e393e757ccb1f1 45,49-51
+  s_4ea74a70fac487::t_97484f1816e513 52
+cmd/perfcheck/main_test.go
+  s_4ea74a70fac487::t_32ebb2cd129e01 467-468,471,479
+  s_4ea74a70fac487::t_60659152c1c0ac 966-971
+  s_4ea74a70fac487::t_5e4701e7be7235 541-542,545,547,554-555
+  s_4ea74a70fac487::t_d121b1632f180b 1048-1081
+  s_4ea74a70fac487::t_06529464bb99ff 397,401
+  s_4ea74a70fac487::t_e0189d0b0711e8 418,425,427,432,438,440
+  s_4ea74a70fac487::t_8da56fc087f5dc 1083,1095
+  s_4ea74a70fac487::t_29a7e22d299f46 308
+  s_4ea74a70fac487::t_518eac7a75937b 947-948
+  s_4ea74a70fac487::t_8086db4cedc3d8 241-242,245-246,259,262,272-274,276,286-287,300-307,309-311
+cmd/mcgo/app_test.go
+  s_4ea74a70fac487::t_a75226c87dabd7 6
+  s_4ea74a70fac487::t_3bbd936adaff1c 1966-2051
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.21",
+  "base_commit_sha": "1b611c3f3b3add94bf45039e80d00ed191403942",
+  "prompts": {},
+  "sessions": {
+    "s_4ea74a70fac487": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "84c8650d-e806-4f67-bded-c30638f1c46a",
+        "model": "deepseek-v4-flash"
+      },
+      "human_author": "chenyang <904852749@qq.com>"
+    }
+  }
+}
