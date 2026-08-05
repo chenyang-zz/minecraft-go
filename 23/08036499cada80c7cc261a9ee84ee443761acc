@@ -1,0 +1,22 @@
+.superpowers/sdd/tasks/task-1-report.md
+  s_663cfd4efb4df4::t_cc129a3c3d4df3 24,30
+  s_663cfd4efb4df4::t_2318e5b2952453 1-23,25-29
+openspec/changes/m4i-authoritative-celestial-sky/tasks.md
+  s_663cfd4efb4df4::t_2318e5b2952453 3-4
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.21",
+  "base_commit_sha": "2308036499cada80c7cc261a9ee84ee443761acc",
+  "prompts": {},
+  "sessions": {
+    "s_663cfd4efb4df4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fd1e3-5b75-7723-881d-d3ab5fd698a7",
+        "model": "gpt-5.6-terra"
+      },
+      "human_author": "chenyang <904852749@qq.com>"
+    }
+  }
+}
