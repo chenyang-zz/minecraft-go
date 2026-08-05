@@ -1,0 +1,23 @@
+cmd/mcgo/app_test.go
+  s_663cfd4efb4df4::t_f3ab228c120f7c 1974-1975
+openspec/changes/m4i-authoritative-celestial-sky/tasks.md
+  s_663cfd4efb4df4::t_89316e068b26a3 19
+cmd/mcgo/app.go
+  s_663cfd4efb4df4::t_01a48fc8fe83a8 64-76
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.21",
+  "base_commit_sha": "ab2583f464a409d39c9ba39b1f5fe6693821f822",
+  "prompts": {},
+  "sessions": {
+    "s_663cfd4efb4df4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fd1e3-5b75-7723-881d-d3ab5fd698a7",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "chenyang <904852749@qq.com>"
+    }
+  }
+}
