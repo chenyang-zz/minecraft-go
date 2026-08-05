@@ -1,0 +1,24 @@
+cmd/perfcheck/main_test.go
+  s_663cfd4efb4df4::t_5fd5b63585bd79 309-311
+cmd/mcgo/benchmark_v6_test.go
+  s_663cfd4efb4df4::t_8d9a29efec98ad 664-665,667-668,670-678,685-689,693-713
+  s_663cfd4efb4df4::t_7178baec377350 666,669,679-684,690-692
+cmd/perfcheck/main.go
+  s_663cfd4efb4df4::t_b7a9d2f65e3c0a 70-72
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.21",
+  "base_commit_sha": "f7d8f261e910863e189666f6e2181e606996f42f",
+  "prompts": {},
+  "sessions": {
+    "s_663cfd4efb4df4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fd1e3-5b75-7723-881d-d3ab5fd698a7",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "chenyang <904852749@qq.com>"
+    }
+  }
+}
