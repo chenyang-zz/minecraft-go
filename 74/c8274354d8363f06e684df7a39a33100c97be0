@@ -1,0 +1,42 @@
+openspec/changes/m4i-authoritative-celestial-sky/tasks.md
+  s_663cfd4efb4df4::t_09d51fd848018f 13-15
+internal/render/shader/sky.wgsl
+  s_663cfd4efb4df4::t_f9cf2458f0567f 57
+  s_663cfd4efb4df4::t_7c995ff7d7ae63 2-3,11,21,23-24,28,33-56,59-74,76-106
+  s_663cfd4efb4df4::t_46095f23027aa5 29-32,58
+  s_663cfd4efb4df4::t_83ca755c8ecab7 1,4-10,12-20,22,25-27,75,107
+internal/render/sky_test.go
+  s_663cfd4efb4df4::t_cbc03ea1b22b8c 223
+  s_663cfd4efb4df4::t_1db8434d8e2757 1-3,7-8,11,13,15-16,19-55,69,74-75,409-443,448-483,485-487,494-534
+  s_663cfd4efb4df4::t_48e7ca09a4f969 76-86,88,90-96
+  s_663cfd4efb4df4::t_4276435c4d7ac8 87,89,97-143,347-348,399,401-408,484,488-493
+  s_663cfd4efb4df4::t_53787d826e58f7 235-237,367-385
+  s_663cfd4efb4df4::t_d4404c2ef4c7f3 4,6,12,14,17-18,144-193,196-222,224-234,238-346,349-366,386-398,400
+  s_663cfd4efb4df4::t_90ea8e4864f9dd 194-195
+  s_663cfd4efb4df4::t_163d91e8a61014 5,9-10,56-68,70-73,444-447,535-570
+internal/render/hot_path_allocation_test.go
+  s_663cfd4efb4df4::t_e5c746c3f8ee10 11-12,18-36
+  s_663cfd4efb4df4::t_e53471a34481e9 37
+internal/render/renderer.go
+  s_663cfd4efb4df4::t_83ca755c8ecab7 28-30,69,81-82,146-150,212-237,580-582,586-588,599
+  s_663cfd4efb4df4::t_d1d30073b4c2da 567-570
+  s_663cfd4efb4df4::t_b43a55d435ea45 101-102,464-467,520,529
+  s_663cfd4efb4df4::t_43218f3422ead7 33-35,38-41,521-528,530-537
+  s_663cfd4efb4df4::t_12e4b6a2948081 76-80,480-482
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.21",
+  "base_commit_sha": "74c8274354d8363f06e684df7a39a33100c97be0",
+  "prompts": {},
+  "sessions": {
+    "s_663cfd4efb4df4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fd1e3-5b75-7723-881d-d3ab5fd698a7",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "chenyang <904852749@qq.com>"
+    }
+  }
+}
