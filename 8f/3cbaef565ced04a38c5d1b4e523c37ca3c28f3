@@ -1,0 +1,26 @@
+internal/render/hot_path_allocation_test.go
+  s_663cfd4efb4df4::t_2dcb393266fb11 13,25-28,34-36,212-215,220-222,237-242
+  s_663cfd4efb4df4::t_253b87b68c88bc 243
+internal/render/cull.go
+  s_663cfd4efb4df4::t_bd8641d2d7c815 31,131-132,161-162
+internal/render/sky_test.go
+  s_663cfd4efb4df4::t_45cc8e93d7b263 5,21-38
+  s_663cfd4efb4df4::t_99d935e8a4f740 8,40-43,176-179
+  s_663cfd4efb4df4::t_07d7e014c9d76c 39
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.21",
+  "base_commit_sha": "8f3cbaef565ced04a38c5d1b4e523c37ca3c28f3",
+  "prompts": {},
+  "sessions": {
+    "s_663cfd4efb4df4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fd1e3-5b75-7723-881d-d3ab5fd698a7",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "chenyang <904852749@qq.com>"
+    }
+  }
+}
