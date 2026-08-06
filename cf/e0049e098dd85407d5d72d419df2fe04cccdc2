@@ -1,0 +1,65 @@
+openspec/changes/m4i-authoritative-celestial-sky/tasks.md
+  s_663cfd4efb4df4::t_f911775f2acd26 1
+  s_663cfd4efb4df4::t_0c56edf8fc4e9f 2,5-7,10-12,16-18,21-23,27-29
+  s_543ec4603a1aea::t_39e7d407e04231 3-4,8-9,13-15,19-20,24-26,30-68
+openspec/changes/m4i-authoritative-celestial-sky/proposal.md
+  s_663cfd4efb4df4::t_4d3f7d2fb5aa1d 1-2,4-10,14-23,26-30,33
+  s_663cfd4efb4df4::t_f911775f2acd26 3,11,24-25
+  s_543ec4603a1aea::t_39e7d407e04231 12-13,31-32
+AGENTS.md
+  s_5412596510d0da::t_062bd1885e7f26 73
+openspec/changes/m4i-authoritative-celestial-sky/specs/celestial-sky-presentation/spec.md
+  s_663cfd4efb4df4::t_148449aa2205c5 1-70,72
+  s_663cfd4efb4df4::t_f911775f2acd26 71,73
+openspec/changes/m4i-authoritative-celestial-sky/specs/bounded-benchmark-workload/spec.md
+  s_663cfd4efb4df4::t_f911775f2acd26 4,34-35,38-39,42-43,51-52,59
+  s_663cfd4efb4df4::t_148449aa2205c5 1-3,5-33,36-37,40-41,44-50,53-58,60
+  s_543ec4603a1aea::t_39e7d407e04231 61-69
+openspec/changes/m4i-authoritative-celestial-sky/.openspec.yaml
+  s_663cfd4efb4df4::t_3eabc29352dd62 1-2
+openspec/changes/m4i-authoritative-celestial-sky/design.md
+  s_663cfd4efb4df4::t_6462d42b5e25eb 1-4,6-19,21-26,28-34,36-42,44-46,48,51-54,57-68,70,72-73,102,104-107,110-115,117-121,129-131,133
+  s_543ec4603a1aea::t_39e7d407e04231 43,47,49-50,74-101,103,109,122-128,135-138
+  s_663cfd4efb4df4::t_e78fa83e7e0141 27,55-56
+  s_663cfd4efb4df4::t_0c56edf8fc4e9f 35
+  s_663cfd4efb4df4::t_639195ca1cc09a 20,108
+  s_663cfd4efb4df4::t_f911775f2acd26 5,69,71,116,132,134
+openspec/changes/m4i-authoritative-celestial-sky/specs/hardware-performance-baselines/spec.md
+  s_543ec4603a1aea::t_39e7d407e04231 15-23,62-64
+  s_663cfd4efb4df4::t_148449aa2205c5 1-3,5,10-14,24-61,65-66,68-70,72,75-76,79-99
+  s_663cfd4efb4df4::t_f911775f2acd26 4,6-9,67,71,73-74,77-78
+CLAUDE.md
+  s_5412596510d0da::t_062bd1885e7f26 73
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.21",
+  "base_commit_sha": "cfe0049e098dd85407d5d72d419df2fe04cccdc2",
+  "prompts": {},
+  "sessions": {
+    "s_5412596510d0da": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fd215-22cb-7503-b430-430d5c6ee5c7",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "chenyang <904852749@qq.com>"
+    },
+    "s_543ec4603a1aea": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c811b453-b1d7-4d7f-b6c0-e4bd3ec4b3cf",
+        "model": "deepseek-v4-flash"
+      },
+      "human_author": "chenyang <904852749@qq.com>"
+    },
+    "s_663cfd4efb4df4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fd1e3-5b75-7723-881d-d3ab5fd698a7",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "chenyang <904852749@qq.com>"
+    }
+  }
+}
