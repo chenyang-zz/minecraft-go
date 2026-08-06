@@ -1,0 +1,24 @@
+openspec/changes/m4i-authoritative-celestial-sky/tasks.md
+  s_663cfd4efb4df4::t_5962bf3fffef86 49-51
+internal/storage/memory.go
+  s_663cfd4efb4df4::t_92bcc0dee4b4ba 24,85-88,93,153-168,173
+internal/storage/memory_test.go
+  s_663cfd4efb4df4::t_bb1ea4a493ac0b 6,160-197
+  s_663cfd4efb4df4::t_3a9a74d4a36c6f 130-159,198-199
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.21",
+  "base_commit_sha": "5e08ad839cd9271ada6770a2cca9992c908acfc3",
+  "prompts": {},
+  "sessions": {
+    "s_663cfd4efb4df4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fd1e3-5b75-7723-881d-d3ab5fd698a7",
+        "model": "gpt-5.6-terra"
+      },
+      "human_author": "chenyang <904852749@qq.com>"
+    }
+  }
+}
