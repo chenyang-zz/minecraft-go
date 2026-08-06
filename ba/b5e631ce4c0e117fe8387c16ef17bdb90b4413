@@ -1,0 +1,22 @@
+docs/notes/perf-baseline.md
+  s_663cfd4efb4df4::t_77ffe8fee432ab 91,121
+  s_663cfd4efb4df4::t_9ab5669d2336f3 87-90,92-120,122-157
+openspec/changes/m4i-authoritative-celestial-sky/tasks.md
+  s_663cfd4efb4df4::t_c8454b47c976b0 42,45-47
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.21",
+  "base_commit_sha": "bab5e631ce4c0e117fe8387c16ef17bdb90b4413",
+  "prompts": {},
+  "sessions": {
+    "s_663cfd4efb4df4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fd1e3-5b75-7723-881d-d3ab5fd698a7",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "chenyang <904852749@qq.com>"
+    }
+  }
+}
