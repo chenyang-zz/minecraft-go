@@ -1,0 +1,21 @@
+internal/storage/memory_test.go
+  s_663cfd4efb4df4::t_b4aa807a846a75 136-139,144,157-160,169-172,211-227
+docs/notes/perf-baseline.md
+  s_663cfd4efb4df4::t_b4aa807a846a75 35
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.21",
+  "base_commit_sha": "89cdf16a2727a1f8de3b14982f433ae7d8184c20",
+  "prompts": {},
+  "sessions": {
+    "s_663cfd4efb4df4": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fd1e3-5b75-7723-881d-d3ab5fd698a7",
+        "model": "gpt-5.6-terra"
+      },
+      "human_author": "chenyang <904852749@qq.com>"
+    }
+  }
+}
