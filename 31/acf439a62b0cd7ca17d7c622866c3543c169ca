@@ -1,0 +1,29 @@
+internal/sim/engine_run.go
+  s_b1d061ec182ac5::t_63c8893bd70405 1-56
+internal/sim/engine_step.go
+  s_b1d061ec182ac5::t_3bf00622600bde 1-303
+internal/sim/engine_changes.go
+  s_b1d061ec182ac5::t_5f912431fd1f0e 1-105
+internal/sim/engine_subscription.go
+  s_b1d061ec182ac5::t_c9ef8a760916cc 1-241
+internal/sim/engine_placement.go
+  s_b1d061ec182ac5::t_3607c69ba0e926 1-218
+openspec/changes/m4o-responsibility-oriented-code-organization/tasks.md
+  s_b1d061ec182ac5::t_6c9163d22486a7 23
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.21",
+  "base_commit_sha": "31acf439a62b0cd7ca17d7c622866c3543c169ca",
+  "prompts": {},
+  "sessions": {
+    "s_b1d061ec182ac5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fb3c8-79e9-70c1-8c00-86412dd3809b",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "chenyang <904852749@qq.com>"
+    }
+  }
+}
