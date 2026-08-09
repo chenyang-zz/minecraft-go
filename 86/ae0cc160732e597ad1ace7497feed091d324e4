@@ -1,0 +1,26 @@
+internal/server/block_light_integration_test.go
+  s_b1d061ec182ac5::t_fd398d0c500746 4-6,8,10-17,50-257,259-261,263-320,322-366,368-408
+  s_b1d061ec182ac5::t_4aa6c59ae26784 258,262
+  s_b1d061ec182ac5::t_631e8e60be1565 1-3,7,9,18-35,37-41,49,321,409
+  s_b1d061ec182ac5::t_9043a93ccfa8eb 42-48
+  s_b1d061ec182ac5::t_3e79fd76186497 36
+  s_b1d061ec182ac5::t_9f0b104e380b53 367
+openspec/changes/m4n-static-block-light/tasks.md
+  s_b1d061ec182ac5::t_b5bcdaa23c8d91 36-38
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.21",
+  "base_commit_sha": "86ae0cc160732e597ad1ace7497feed091d324e4",
+  "prompts": {},
+  "sessions": {
+    "s_b1d061ec182ac5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fb3c8-79e9-70c1-8c00-86412dd3809b",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "chenyang <904852749@qq.com>"
+    }
+  }
+}
