@@ -1,0 +1,38 @@
+internal/core/item.go
+  s_b1d061ec182ac5::t_07a1a134e4d110 26,145-146,156,214-215
+internal/core/block.go
+  s_b1d061ec182ac5::t_07a1a134e4d110 41
+internal/assets/procedural.go
+  s_b1d061ec182ac5::t_07a1a134e4d110 160-172
+internal/sim/mining.go
+  s_b1d061ec182ac5::t_07a1a134e4d110 56-57
+internal/assets/blocks_test.go
+  s_b1d061ec182ac5::t_ee2084bd1e3007 9,63-88
+  s_b1d061ec182ac5::t_d36b1f994cae07 89
+internal/core/light_block_test.go
+  s_b1d061ec182ac5::t_ee2084bd1e3007 1-33
+internal/assets/blocks.go
+  s_b1d061ec182ac5::t_07a1a134e4d110 21,44,74-75,90-95
+  s_b1d061ec182ac5::t_5bd204df833a1d 96-97
+internal/sim/mining_test.go
+  s_b1d061ec182ac5::t_ee2084bd1e3007 17-20,47-48,50,285-287,647,688
+  s_b1d061ec182ac5::t_f71bcd7827d436 38-41
+openspec/changes/m4n-static-block-light/tasks.md
+  s_b1d061ec182ac5::t_91ae657d5d877d 5-7
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.21",
+  "base_commit_sha": "0a30f6206e1141d1b0e96e03b9ff137d1daa6e54",
+  "prompts": {},
+  "sessions": {
+    "s_b1d061ec182ac5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fb3c8-79e9-70c1-8c00-86412dd3809b",
+        "model": "gpt-5.6-terra"
+      },
+      "human_author": "chenyang <904852749@qq.com>"
+    }
+  }
+}
