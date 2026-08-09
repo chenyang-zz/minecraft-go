@@ -1,0 +1,21 @@
+docs/superpowers/plans/2026-08-09-m4n-static-block-light.md
+  s_b1d061ec182ac5::t_db314029bdaa27 37,318,329,366-370,427-428,434,437,446,530,615,619,630,906,908-912,1128,1166
+  s_b1d061ec182ac5::t_7b3f2c74869dec 1-36,38-317,319-328,330-365,371-426,429-433,435-436,438-445,447-529,531-614,616-618,620-629,631-632
+  s_b1d061ec182ac5::t_8193fc64d17712 633-905,907,913-1127,1129-1165,1167-1170
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.21",
+  "base_commit_sha": "aee7b3997d205e0f49b2f1bb7efd0b12e8db1c94",
+  "prompts": {},
+  "sessions": {
+    "s_b1d061ec182ac5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fb3c8-79e9-70c1-8c00-86412dd3809b",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "chenyang <904852749@qq.com>"
+    }
+  }
+}
