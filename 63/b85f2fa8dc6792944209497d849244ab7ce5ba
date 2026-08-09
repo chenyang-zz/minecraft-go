@@ -1,0 +1,29 @@
+CLAUDE.md
+  s_b1d061ec182ac5::t_4ecd21b04d26f0 7
+openspec/config.yaml
+  s_b1d061ec182ac5::t_4ecd21b04d26f0 6
+docs/notes/lan-server.md
+  s_b1d061ec182ac5::t_4ecd21b04d26f0 38-39,44,50
+AGENTS.md
+  s_b1d061ec182ac5::t_4ecd21b04d26f0 7
+README.md
+  s_b1d061ec182ac5::t_4ecd21b04d26f0 5,148,206,213,215-218
+openspec/changes/m4n-static-block-light/tasks.md
+  s_b1d061ec182ac5::t_e5e263b8e3883d 50-53
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.21",
+  "base_commit_sha": "63b85f2fa8dc6792944209497d849244ab7ce5ba",
+  "prompts": {},
+  "sessions": {
+    "s_b1d061ec182ac5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fb3c8-79e9-70c1-8c00-86412dd3809b",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "chenyang <904852749@qq.com>"
+    }
+  }
+}
