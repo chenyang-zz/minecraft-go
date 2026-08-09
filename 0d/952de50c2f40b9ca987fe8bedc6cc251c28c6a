@@ -1,0 +1,43 @@
+openspec/changes/m4n-static-block-light/proposal.md
+  s_b1d061ec182ac5::t_7c1d4b3d474175 1-35
+openspec/changes/m4n-static-block-light/specs/authoritative-mining/spec.md
+  s_b1d061ec182ac5::t_5efd42a95e5fef 1-59
+openspec/changes/m4n-static-block-light/specs/authoritative-daylight/spec.md
+  s_b1d061ec182ac5::t_5efd42a95e5fef 1-29
+openspec/changes/m4n-static-block-light/specs/static-block-light/spec.md
+  s_b1d061ec182ac5::t_5efd42a95e5fef 1-85
+openspec/changes/m4n-static-block-light/design.md
+  s_b1d061ec182ac5::t_d38f13eb81dd30 1-89
+openspec/changes/m4n-static-block-light/specs/hardware-performance-baselines/spec.md
+  s_b1d061ec182ac5::t_a1810d5d642c6d 1-94
+openspec/changes/m4n-static-block-light/specs/authoritative-inventory/spec.md
+  s_b1d061ec182ac5::t_8876f37cc4e191 1-35,46-82
+  s_b1d061ec182ac5::t_042ef35908f591 36-45
+openspec/changes/m4n-static-block-light/tasks.md
+  s_b1d061ec182ac5::t_cc72f2b301abd5 18
+  s_b1d061ec182ac5::t_ffcc5801d24c0c 53
+  s_b1d061ec182ac5::t_79b52de0383c13 1-17,19-52
+openspec/changes/m4n-static-block-light/specs/bounded-benchmark-workload/spec.md
+  s_b1d061ec182ac5::t_28fc448ab2a1ca 1-93
+openspec/changes/m4n-static-block-light/specs/visual-verification/spec.md
+  s_b1d061ec182ac5::t_042ef35908f591 3
+  s_b1d061ec182ac5::t_174d01e217f1da 1-2,4-30
+openspec/changes/m4n-static-block-light/.openspec.yaml
+  s_b1d061ec182ac5::t_b1a3249ef616fd 1-2
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.21",
+  "base_commit_sha": "0d952de50c2f40b9ca987fe8bedc6cc251c28c6a",
+  "prompts": {},
+  "sessions": {
+    "s_b1d061ec182ac5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fb3c8-79e9-70c1-8c00-86412dd3809b",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "chenyang <904852749@qq.com>"
+    }
+  }
+}
