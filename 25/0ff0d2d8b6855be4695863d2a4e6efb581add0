@@ -1,0 +1,29 @@
+internal/storage/chunk_codec_logical.go
+  s_b1d061ec182ac5::t_a04ea13eef6eae 1-234
+openspec/changes/m4o-responsibility-oriented-code-organization/tasks.md
+  s_b1d061ec182ac5::t_8a30f7751939a8 19
+internal/storage/chunk_codec_primitives.go
+  s_b1d061ec182ac5::t_ebf38b0210fa79 1-84
+internal/storage/chunk_codec_helpers_test.go
+  s_b1d061ec182ac5::t_d456b921e9ef4f 1-112
+internal/storage/chunk_codec_roundtrip_test.go
+  s_b1d061ec182ac5::t_d456b921e9ef4f 1-70
+internal/storage/chunk_codec_container.go
+  s_b1d061ec182ac5::t_ebf38b0210fa79 1-325
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.21",
+  "base_commit_sha": "250ff0d2d8b6855be4695863d2a4e6efb581add0",
+  "prompts": {},
+  "sessions": {
+    "s_b1d061ec182ac5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fb3c8-79e9-70c1-8c00-86412dd3809b",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "chenyang <904852749@qq.com>"
+    }
+  }
+}
