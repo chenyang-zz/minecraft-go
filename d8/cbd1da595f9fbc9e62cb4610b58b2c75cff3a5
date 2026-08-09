@@ -1,0 +1,48 @@
+internal/mesh/greedy_test.go
+  s_b1d061ec182ac5::t_aae349f351de09 6,17-22,85,100,108,136,157,181
+internal/mesh/light_internal_test.go
+  s_b1d061ec182ac5::t_362ecf110fb1bb 28-36,161-171
+  s_b1d061ec182ac5::t_e27bb1780a3b44 89
+  s_b1d061ec182ac5::t_8658850bf2a5c8 132
+  s_b1d061ec182ac5::t_aae349f351de09 1-15,22,26-27,39-41,47-84,86-88,90-95,97-99,157,160,172
+  s_b1d061ec182ac5::t_5c4bd7df18ed4b 16-21,23-25,37-38,42-46,85,96,100-131,133-156,158-159
+cmd/gfxspike/main.go
+  s_b1d061ec182ac5::t_aae349f351de09 110
+internal/mesh/greedy.go
+  s_b1d061ec182ac5::t_aae349f351de09 9,21,23
+  s_b1d061ec182ac5::t_e27bb1780a3b44 63
+  s_b1d061ec182ac5::t_f3f3f19224978a 60-62
+internal/mesh/light_test.go
+  s_b1d061ec182ac5::t_3965bd9b5ee8a0 52,59-61,77,88,96,98-159,161-184,188-228,237-269
+  s_b1d061ec182ac5::t_162690fa75d822 160
+  s_b1d061ec182ac5::t_0c35363a756b2d 185-187,229-236
+  s_b1d061ec182ac5::t_aae349f351de09 1-51,53-58,62-76,78-87,89-95,97,270-381
+docs/superpowers/plans/2026-08-09-m4n-static-block-light.md
+  s_b1d061ec182ac5::t_cf40f9d2063e0a 625
+internal/client/mesher.go
+  s_b1d061ec182ac5::t_aae349f351de09 307,323
+openspec/changes/m4n-static-block-light/tasks.md
+  s_b1d061ec182ac5::t_106fe355135cb9 17-20
+internal/mesh/light.go
+  s_b1d061ec182ac5::t_e27bb1780a3b44 9-13,16-21,24-25,33-34,38-40,43,56-65,69-70,72-93,95-100,103,105-112,116-120,122,126-131,134-135,137-139,142-143,146
+  s_b1d061ec182ac5::t_aae349f351de09 1-8,14-15,22-23,26-32,35-37,41-42,44-55,66-68,71,94,101-102,104,121,123-125,132-133,136,140-141,144-145,147-150
+  s_b1d061ec182ac5::t_ab0e255442bce8 113-115
+internal/render/bench_test.go
+  s_b1d061ec182ac5::t_aae349f351de09 35
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.21",
+  "base_commit_sha": "d8cbd1da595f9fbc9e62cb4610b58b2c75cff3a5",
+  "prompts": {},
+  "sessions": {
+    "s_b1d061ec182ac5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fb3c8-79e9-70c1-8c00-86412dd3809b",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "chenyang <904852749@qq.com>"
+    }
+  }
+}
