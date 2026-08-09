@@ -1,0 +1,22 @@
+docs/notes/perf-baseline.md
+  s_b1d061ec182ac5::t_7a7ee22ac4234c 19,21
+  s_b1d061ec182ac5::t_39a7e855d5ff2f 5,7,9,15-16,26-29,31
+docs/notes/perf-baseline.json
+  s_b1d061ec182ac5::t_fe0a78c5625df9 7,9,11,14-23,27-33,43-46,54-58,61-62,67-70,74-78,81-85,89-92,95-99,102-106,109-113,116-120,124-127,130,134
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.21",
+  "base_commit_sha": "06bc98c525c791bb5c46a63da7f5b1c92adb72b1",
+  "prompts": {},
+  "sessions": {
+    "s_b1d061ec182ac5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fb3c8-79e9-70c1-8c00-86412dd3809b",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "chenyang <904852749@qq.com>"
+    }
+  }
+}
