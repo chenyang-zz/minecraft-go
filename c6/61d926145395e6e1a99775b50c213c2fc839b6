@@ -1,0 +1,28 @@
+openspec/changes/m4o-responsibility-oriented-code-organization/design.md
+  s_b1d061ec182ac5::t_ac0f62183f90ba 1-109
+openspec/changes/m4o-responsibility-oriented-code-organization/tasks.md
+  s_b1d061ec182ac5::t_db0e73e86de791 1-71
+openspec/changes/m4o-responsibility-oriented-code-organization/specs/repository-code-organization/spec.md
+  s_b1d061ec182ac5::t_ac0f62183f90ba 1-7,10-15,18-23,26-29
+  s_b1d061ec182ac5::t_4303cb5b5b5e50 8-9,16-17,24-25
+openspec/changes/m4o-responsibility-oriented-code-organization/proposal.md
+  s_b1d061ec182ac5::t_8454df50e58d29 1-36
+openspec/changes/m4o-responsibility-oriented-code-organization/.openspec.yaml
+  s_b1d061ec182ac5::t_afd5309ff2851e 1-2
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.21",
+  "base_commit_sha": "c661d926145395e6e1a99775b50c213c2fc839b6",
+  "prompts": {},
+  "sessions": {
+    "s_b1d061ec182ac5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fb3c8-79e9-70c1-8c00-86412dd3809b",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "chenyang <904852749@qq.com>"
+    }
+  }
+}
