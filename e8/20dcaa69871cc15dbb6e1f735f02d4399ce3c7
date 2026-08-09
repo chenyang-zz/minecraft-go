@@ -1,0 +1,53 @@
+openspec/changes/m4n-static-block-light/tasks.md
+  s_b1d061ec182ac5::t_185350f2d3276d 11-12
+  s_b1d061ec182ac5::t_944e8df21885ad 13
+internal/storage/chunk_light_block_test.go
+  s_b1d061ec182ac5::t_aa502002cdfe0c 1-71,87-88
+  s_b1d061ec182ac5::t_3c2e4e11526080 72-86
+internal/storage/chunk_chest_test.go
+  s_b1d061ec182ac5::t_aa502002cdfe0c 51-52,141-142,149-150
+  s_b1d061ec182ac5::t_7c72b05175168b 151
+internal/network/worldtime_test.go
+  s_b1d061ec182ac5::t_aa502002cdfe0c 10-12,16-18,26,91,112
+internal/server/tcp_integration_test.go
+  s_b1d061ec182ac5::t_88a1ca28c86bab 552-553
+internal/storage/migration_test.go
+  s_b1d061ec182ac5::t_aa502002cdfe0c 6,13-17,19-39
+  s_b1d061ec182ac5::t_9b2e38e6e72de2 18
+  s_b1d061ec182ac5::t_182c1c66825104 40
+internal/storage/chunk_codec.go
+  s_b1d061ec182ac5::t_d50e2e7bb759b5 16
+internal/network/packet_test.go
+  s_b1d061ec182ac5::t_3c2e4e11526080 43,154
+  s_b1d061ec182ac5::t_aa502002cdfe0c 83-84
+internal/network/drop_test.go
+  s_b1d061ec182ac5::t_aa502002cdfe0c 142-144
+internal/storage/chunk_codec_fuzz_test.go
+  s_b1d061ec182ac5::t_aa502002cdfe0c 22
+internal/network/codec_test.go
+  s_b1d061ec182ac5::t_aa502002cdfe0c 25,63-64
+internal/network/packet.go
+  s_b1d061ec182ac5::t_d50e2e7bb759b5 10-11
+internal/storage/player_codec_test.go
+  s_b1d061ec182ac5::t_aa502002cdfe0c 70-89
+internal/storage/migration.go
+  s_b1d061ec182ac5::t_d50e2e7bb759b5 49-52
+internal/storage/chunk_furnace_test.go
+  s_b1d061ec182ac5::t_185350f2d3276d 60-61
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.21",
+  "base_commit_sha": "e820dcaa69871cc15dbb6e1f735f02d4399ce3c7",
+  "prompts": {},
+  "sessions": {
+    "s_b1d061ec182ac5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fb3c8-79e9-70c1-8c00-86412dd3809b",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "chenyang <904852749@qq.com>"
+    }
+  }
+}
