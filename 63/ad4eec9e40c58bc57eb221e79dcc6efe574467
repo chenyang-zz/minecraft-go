@@ -1,0 +1,24 @@
+internal/core/light_block_test.go
+  s_b1d061ec182ac5::t_cee1d6fee6b1f3 18-22
+internal/assets/blocks_test.go
+  s_b1d061ec182ac5::t_cee1d6fee6b1f3 64-65,69-70,76-81
+internal/sim/mining_test.go
+  s_b1d061ec182ac5::t_cee1d6fee6b1f3 653,669-670
+  s_b1d061ec182ac5::t_145b71790769a3 671
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.21",
+  "base_commit_sha": "63ad4eec9e40c58bc57eb221e79dcc6efe574467",
+  "prompts": {},
+  "sessions": {
+    "s_b1d061ec182ac5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fb3c8-79e9-70c1-8c00-86412dd3809b",
+        "model": "gpt-5.6-terra"
+      },
+      "human_author": "chenyang <904852749@qq.com>"
+    }
+  }
+}
