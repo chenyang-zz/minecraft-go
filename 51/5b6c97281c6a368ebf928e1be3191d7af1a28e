@@ -1,0 +1,27 @@
+internal/render/daylight_test.go
+  s_b1d061ec182ac5::t_3d9fcacbc312a0 185-189,191-192,194-240
+internal/render/shader/terrain.wgsl
+  s_b1d061ec182ac5::t_7f40be005a7b18 72-75
+openspec/changes/m4n-static-block-light/tasks.md
+  s_b1d061ec182ac5::t_b0d985c64caa6a 24-26
+internal/client/skylight_test.go
+  s_b1d061ec182ac5::t_2ffe0abc78dce9 442-449
+  s_b1d061ec182ac5::t_afe7a61b20cae1 93-192,412-441,450-461
+  s_b1d061ec182ac5::t_f479a02a0cfc66 462
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.21",
+  "base_commit_sha": "515b6c97281c6a368ebf928e1be3191d7af1a28e",
+  "prompts": {},
+  "sessions": {
+    "s_b1d061ec182ac5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fb3c8-79e9-70c1-8c00-86412dd3809b",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "chenyang <904852749@qq.com>"
+    }
+  }
+}
