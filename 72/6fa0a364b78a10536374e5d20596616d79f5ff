@@ -1,0 +1,23 @@
+openspec/changes/m4o-responsibility-oriented-code-organization/tasks.md
+  s_b1d061ec182ac5::t_7174ca75376a95 47
+internal/render/renderer_draw.go
+  s_b1d061ec182ac5::t_9c2cc400bd4560 1-160
+internal/render/renderer_upload.go
+  s_b1d061ec182ac5::t_9c2cc400bd4560 1-175
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.21",
+  "base_commit_sha": "726fa0a364b78a10536374e5d20596616d79f5ff",
+  "prompts": {},
+  "sessions": {
+    "s_b1d061ec182ac5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fb3c8-79e9-70c1-8c00-86412dd3809b",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "chenyang <904852749@qq.com>"
+    }
+  }
+}
