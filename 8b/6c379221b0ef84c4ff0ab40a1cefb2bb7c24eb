@@ -1,0 +1,43 @@
+openspec/changes/m4o-responsibility-oriented-code-organization/tasks.md
+  s_b1d061ec182ac5::t_8e67ff8125d5f7 43
+internal/client/predictor_reconcile_test.go
+  s_b1d061ec182ac5::t_ed054cdff79631 1-6,8,10-286
+  s_b1d061ec182ac5::t_ccd6231fdf71cc 7,9
+internal/client/mesher_queue.go
+  s_b1d061ec182ac5::t_ed054cdff79631 1-37
+internal/client/mesher_worker.go
+  s_b1d061ec182ac5::t_ed054cdff79631 1-164
+.superpowers/sdd/2026-08-10-m4o-responsibility-oriented-code-organization/task-11-report.md
+  s_b1d061ec182ac5::t_8e67ff8125d5f7 1-31
+internal/client/predictor_presentation_test.go
+  s_b1d061ec182ac5::t_ed054cdff79631 1-7,9,11-338
+  s_b1d061ec182ac5::t_ccd6231fdf71cc 8,10
+internal/client/predictor_advance.go
+  s_b1d061ec182ac5::t_ed054cdff79631 1-11,13-141
+  s_b1d061ec182ac5::t_d6f01735b4027b 12
+internal/client/predictor_presentation.go
+  s_b1d061ec182ac5::t_d6f01735b4027b 11
+  s_b1d061ec182ac5::t_ed054cdff79631 1-10,12-43
+internal/client/predictor_reconcile.go
+  s_b1d061ec182ac5::t_d6f01735b4027b 15
+  s_b1d061ec182ac5::t_ed054cdff79631 1-14,16-135
+internal/client/predictor_helpers_test.go
+  s_b1d061ec182ac5::t_ed054cdff79631 1-5,7,9-206
+  s_b1d061ec182ac5::t_ccd6231fdf71cc 6,8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.21",
+  "base_commit_sha": "8b6c379221b0ef84c4ff0ab40a1cefb2bb7c24eb",
+  "prompts": {},
+  "sessions": {
+    "s_b1d061ec182ac5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fb3c8-79e9-70c1-8c00-86412dd3809b",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "chenyang <904852749@qq.com>"
+    }
+  }
+}
