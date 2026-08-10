@@ -1,0 +1,35 @@
+internal/server/persistence_helpers_test.go
+  s_b1d061ec182ac5::t_410b199816f062 1-366
+internal/server/persistence_schedule_test.go
+  s_b1d061ec182ac5::t_410b199816f062 1-410
+internal/server/persistence_worker.go
+  s_b1d061ec182ac5::t_cd15492694d5e4 1-112
+openspec/changes/m4o-responsibility-oriented-code-organization/tasks.md
+  s_b1d061ec182ac5::t_4949a672bea551 31
+internal/server/persistence_retry.go
+  s_b1d061ec182ac5::t_cd15492694d5e4 1-254
+internal/server/persistence_status.go
+  s_b1d061ec182ac5::t_cd15492694d5e4 1-78
+internal/server/persistence_schedule.go
+  s_b1d061ec182ac5::t_cd15492694d5e4 1-88
+internal/server/persistence_backpressure_test.go
+  s_b1d061ec182ac5::t_410b199816f062 1-121
+internal/server/persistence_metadata.go
+  s_b1d061ec182ac5::t_cd15492694d5e4 1-69
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.21",
+  "base_commit_sha": "f9d9e937ebc20ec72b6e3388408e38ab92211bb3",
+  "prompts": {},
+  "sessions": {
+    "s_b1d061ec182ac5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fb3c8-79e9-70c1-8c00-86412dd3809b",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "chenyang <904852749@qq.com>"
+    }
+  }
+}
