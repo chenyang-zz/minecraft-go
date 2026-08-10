@@ -1,0 +1,43 @@
+internal/server/host_test_helpers_test.go
+  s_b1d061ec182ac5::t_b5911a4dde0f13 1-619
+internal/server/multiplayer_tcp_gameplay_test.go
+  s_b1d061ec182ac5::t_b5911a4dde0f13 1-745
+internal/server/multiplayer_memory_cancel_test.go
+  s_b1d061ec182ac5::t_b5911a4dde0f13 1-32,119-142
+  s_b1d061ec182ac5::t_89c182113e669d 33-118
+openspec/changes/m4o-responsibility-oriented-code-organization/tasks.md
+  s_b1d061ec182ac5::t_1909c7261ceb90 39
+internal/server/transport_parity_integration_test.go
+  s_b1d061ec182ac5::t_b5911a4dde0f13 1-756
+internal/server/host_capacity_test.go
+  s_b1d061ec182ac5::t_b5911a4dde0f13 1-345
+internal/server/tcp_integration_helpers_test.go
+  s_b1d061ec182ac5::t_b5911a4dde0f13 1-332
+internal/server/multiplayer_tcp_capacity_test.go
+  s_b1d061ec182ac5::t_b5911a4dde0f13 1-596
+internal/server/host_lifecycle_test.go
+  s_b1d061ec182ac5::t_b5911a4dde0f13 1-369
+internal/server/furnace_tcp_integration_test.go
+  s_b1d061ec182ac5::t_b5911a4dde0f13 1-132
+internal/server/tcp_restart_integration_test.go
+  s_b1d061ec182ac5::t_434acf1b314eea 1-7,13-811
+  s_b1d061ec182ac5::t_b5911a4dde0f13 8-12
+internal/server/multiplayer_memory_mining_test.go
+  s_b1d061ec182ac5::t_b6ca6dc8030d96 1-19
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.21",
+  "base_commit_sha": "b50371a0058dab70c85d83407f3e797d929558f7",
+  "prompts": {},
+  "sessions": {
+    "s_b1d061ec182ac5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fb3c8-79e9-70c1-8c00-86412dd3809b",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "chenyang <904852749@qq.com>"
+    }
+  }
+}
