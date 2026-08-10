@@ -1,0 +1,33 @@
+internal/server/session_registry.go
+  s_b1d061ec182ac5::t_a5b6ffcb94d5db 1-174
+internal/server/publication_delta.go
+  s_b1d061ec182ac5::t_a5b6ffcb94d5db 1-131
+internal/server/host_shutdown.go
+  s_b1d061ec182ac5::t_a5b6ffcb94d5db 1-130
+internal/server/session_ingress.go
+  s_b1d061ec182ac5::t_a5b6ffcb94d5db 1-258
+internal/server/publication_snapshot.go
+  s_b1d061ec182ac5::t_a5b6ffcb94d5db 1-155
+internal/server/session_heartbeat.go
+  s_b1d061ec182ac5::t_a5b6ffcb94d5db 1-113
+internal/server/host_login.go
+  s_b1d061ec182ac5::t_a5b6ffcb94d5db 1-309
+openspec/changes/m4o-responsibility-oriented-code-organization/tasks.md
+  s_b1d061ec182ac5::t_c25aef0d2980d5 27
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.21",
+  "base_commit_sha": "44f2daa8005c2249b341a26bf71ca4a8abf02611",
+  "prompts": {},
+  "sessions": {
+    "s_b1d061ec182ac5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fb3c8-79e9-70c1-8c00-86412dd3809b",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "chenyang <904852749@qq.com>"
+    }
+  }
+}
