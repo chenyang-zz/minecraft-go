@@ -1,0 +1,21 @@
+internal/server/host_capacity_test.go
+  s_b1d061ec182ac5::t_cf98168fbcc245 9,347-440
+internal/server/host_lifecycle_test.go
+  s_b1d061ec182ac5::t_f474cf028037e5 370-504
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.21",
+  "base_commit_sha": "c7a87e1c31c5ce216017e35c00f5a2a87f0b672c",
+  "prompts": {},
+  "sessions": {
+    "s_b1d061ec182ac5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fb3c8-79e9-70c1-8c00-86412dd3809b",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "chenyang <904852749@qq.com>"
+    }
+  }
+}
