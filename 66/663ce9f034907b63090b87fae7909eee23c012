@@ -1,0 +1,35 @@
+openspec/changes/m4o-responsibility-oriented-code-organization/tasks.md
+  s_b1d061ec182ac5::t_8de91781832c9d 71
+cmd/perfcheck/cli_test.go
+  s_b1d061ec182ac5::t_c66e6d9c4716f8 1-73
+cmd/perfcheck/compare.go
+  s_b1d061ec182ac5::t_aa8bbaa9a8b35f 1-289
+cmd/perfcheck/compare_test.go
+  s_b1d061ec182ac5::t_2c819a74d7cc61 1-203
+cmd/perfcheck/helpers_test.go
+  s_b1d061ec182ac5::t_dc7a88d3ca8fe6 1-141
+cmd/perfcheck/regression.go
+  s_b1d061ec182ac5::t_ea9b17e1923cd1 1-199
+cmd/perfcheck/regression_test.go
+  s_b1d061ec182ac5::t_7f3547eb69a0b2 1-272
+cmd/perfcheck/transport_test.go
+  s_b1d061ec182ac5::t_b0a799f0840f21 1-282
+cmd/perfcheck/validate.go
+  s_b1d061ec182ac5::t_e16b358eba26cd 1-248
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.21",
+  "base_commit_sha": "66663ce9f034907b63090b87fae7909eee23c012",
+  "prompts": {},
+  "sessions": {
+    "s_b1d061ec182ac5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fb3c8-79e9-70c1-8c00-86412dd3809b",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "chenyang <904852749@qq.com>"
+    }
+  }
+}
