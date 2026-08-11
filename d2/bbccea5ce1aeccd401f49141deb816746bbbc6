@@ -1,0 +1,34 @@
+cmd/mcgo/app_test_helpers_test.go
+  s_b1d061ec182ac5::t_95270dc01da146 1-19,21-99
+  s_b1d061ec182ac5::t_bc25e9e842031b 20
+cmd/mcgo/app_protocol_test.go
+  s_b1d061ec182ac5::t_b85b13a912ef0e 1-215
+cmd/mcgo/app_input_test.go
+  s_b1d061ec182ac5::t_3a8902207e21b7 273-283,285-287,289-292,294-295,299-309,311,313-316,318-319
+cmd/mcgo/app_connection_test.go
+  s_b1d061ec182ac5::t_32dfaca0219d09 276
+  s_b1d061ec182ac5::t_4273ca398587b8 1-275,277-724
+cmd/mcgo/app_celestial_test.go
+  s_b1d061ec182ac5::t_d51419b3d11ab5 1-154
+cmd/mcgo/app_render_test.go
+  s_b1d061ec182ac5::t_5eb1bf10490a1e 1-455,457-627
+  s_b1d061ec182ac5::t_4f351bf1b92159 456
+openspec/changes/m4o-responsibility-oriented-code-organization/tasks.md
+  s_b1d061ec182ac5::t_6f1de729968db7 59
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.21",
+  "base_commit_sha": "d2bbccea5ce1aeccd401f49141deb816746bbbc6",
+  "prompts": {},
+  "sessions": {
+    "s_b1d061ec182ac5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fb3c8-79e9-70c1-8c00-86412dd3809b",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "chenyang <904852749@qq.com>"
+    }
+  }
+}
