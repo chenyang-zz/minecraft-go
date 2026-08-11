@@ -1,0 +1,30 @@
+docs/superpowers/specs/2026-08-09-repository-code-organization-design.md
+  s_b1d061ec182ac5::t_5b071c74a0a686 87-88,131,137,166-167
+openspec/changes/m4o-responsibility-oriented-code-organization/proposal.md
+  s_b1d061ec182ac5::t_5753849d062ff1 34
+openspec/changes/m4o-responsibility-oriented-code-organization/design.md
+  s_b1d061ec182ac5::t_a506b733b6f150 43,66,76,91,99
+docs/superpowers/plans/2026-08-10-m4o-responsibility-oriented-code-organization.md
+  s_b1d061ec182ac5::t_149fd1827b11c1 1103-1107,1120,1122,1133,1151-1153,1170-1172
+  s_b1d061ec182ac5::t_55485e01e6bcaf 7
+  s_b1d061ec182ac5::t_cb7ae19ee9d800 1184,1186,1194
+  s_b1d061ec182ac5::t_c02fbaa0cdbab9 1077-1078,1099,1101
+openspec/changes/m4o-responsibility-oriented-code-organization/tasks.md
+  s_b1d061ec182ac5::t_cdf885c4ff586c 51
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.21",
+  "base_commit_sha": "1e2d3af3b301dadb45f40474863c17ef9f94091c",
+  "prompts": {},
+  "sessions": {
+    "s_b1d061ec182ac5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fb3c8-79e9-70c1-8c00-86412dd3809b",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "chenyang <904852749@qq.com>"
+    }
+  }
+}
