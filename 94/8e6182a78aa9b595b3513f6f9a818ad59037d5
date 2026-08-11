@@ -1,0 +1,33 @@
+openspec/changes/m4o-responsibility-oriented-code-organization/tasks.md
+  s_b1d061ec182ac5::t_42cf321ca30bee 63
+cmd/mcgo/capture_image.go
+  s_b1d061ec182ac5::t_1ac7f80995a6f5 1-109
+cmd/mcgo/capture_image_test.go
+  s_b1d061ec182ac5::t_c587ac739643c2 1-161
+cmd/mcgo/capture_scene.go
+  s_b1d061ec182ac5::t_a27556a00e9319 1-164
+cmd/mcgo/interactive.go
+  s_b1d061ec182ac5::t_83a6e0632e023c 1-230
+cmd/mcgo/interactive_test.go
+  s_b1d061ec182ac5::t_15fdb93b1436bf 1-117
+cmd/mcgo/options.go
+  s_b1d061ec182ac5::t_3427fcd73f135d 1-151
+cmd/mcgo/options_test.go
+  s_b1d061ec182ac5::t_1dd8edc4c494c7 1-145
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.21",
+  "base_commit_sha": "948e6182a78aa9b595b3513f6f9a818ad59037d5",
+  "prompts": {},
+  "sessions": {
+    "s_b1d061ec182ac5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fb3c8-79e9-70c1-8c00-86412dd3809b",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "chenyang <904852749@qq.com>"
+    }
+  }
+}
