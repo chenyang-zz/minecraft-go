@@ -1,0 +1,22 @@
+cmd/mcgo/app_protocol_test.go
+  s_b1d061ec182ac5::t_8c6de4b23770e2 216-219
+cmd/mcgo/app_input_test.go
+  s_b1d061ec182ac5::t_a08672d1d7bd4c 6-7,10,1051-1076
+  s_b1d061ec182ac5::t_fe858bcc48b699 1077
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.21",
+  "base_commit_sha": "3b5d042a03b45cfaab7b064a80b66048654c8902",
+  "prompts": {},
+  "sessions": {
+    "s_b1d061ec182ac5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fb3c8-79e9-70c1-8c00-86412dd3809b",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "chenyang <904852749@qq.com>"
+    }
+  }
+}
