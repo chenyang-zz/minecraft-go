@@ -1,0 +1,56 @@
+internal/render/hud/container_test.go
+  s_b1d061ec182ac5::t_d33d30e1be2ba1 1-340
+internal/render/hud/health_test.go
+  s_b1d061ec182ac5::t_d33d30e1be2ba1 1-128
+internal/render/hud/helpers_test.go
+  s_b1d061ec182ac5::t_d33d30e1be2ba1 1-329
+  s_b1d061ec182ac5::t_bdd925c7655c54 330-331
+internal/render/daylight_test.go
+  s_b1d061ec182ac5::t_845f5446213c20 4,18-20,282
+internal/render/hud/encode.go
+  s_b1d061ec182ac5::t_d33d30e1be2ba1 1-40
+internal/render/drop_test.go
+  s_b1d061ec182ac5::t_94e48bf33e4902 49
+internal/render/drop.go
+  s_b1d061ec182ac5::t_ad955d3d6fc459 197-232,238
+internal/render/hud/atlas.go
+  s_b1d061ec182ac5::t_d33d30e1be2ba1 1-50
+internal/render/hud/atlas_test.go
+  s_b1d061ec182ac5::t_d33d30e1be2ba1 1-79
+internal/render/hud/layout_test.go
+  s_b1d061ec182ac5::t_d33d30e1be2ba1 1
+internal/render/hud/renderer_test.go
+  s_b1d061ec182ac5::t_d33d30e1be2ba1 1-211
+cmd/mcgo/app.go
+  s_b1d061ec182ac5::t_18fd874bfd56cb 25,64,76,151,327-328,891,984,986,994,996,1003,1153,1155,1391,1413,1415,1417
+cmd/mcgo/app_test.go
+  s_b1d061ec182ac5::t_18fd874bfd56cb 27,277,411,799,827,843,909,2562,2755,2769,2783
+internal/render/hud/renderer.go
+  s_b1d061ec182ac5::t_d33d30e1be2ba1 1-216
+internal/render/hud/layout.go
+  s_b1d061ec182ac5::t_d33d30e1be2ba1 1,5,62,195,346,354
+internal/render/hud/health.go
+  s_b1d061ec182ac5::t_d33d30e1be2ba1 1-111
+openspec/changes/m4o-responsibility-oriented-code-organization/tasks.md
+  s_b1d061ec182ac5::t_c3ff7766aef6da 51
+internal/render/hud/container.go
+  s_b1d061ec182ac5::t_d33d30e1be2ba1 1-334
+internal/archcheck/dependency_test.go
+  s_b1d061ec182ac5::t_7ac240d670c309 27
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.21",
+  "base_commit_sha": "5b3757ab6a8da63c2bdb5262d456043d6d4afe48",
+  "prompts": {},
+  "sessions": {
+    "s_b1d061ec182ac5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fb3c8-79e9-70c1-8c00-86412dd3809b",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "chenyang <904852749@qq.com>"
+    }
+  }
+}
