@@ -1,0 +1,34 @@
+engine/crates/mcgo_mesh/src/ffi.rs
+  s_b1d061ec182ac5::t_abba40b35eeeb6 396
+  s_b1d061ec182ac5::t_3b89681f907fe6 38-40,77,520
+  s_b1d061ec182ac5::t_99acdb43acc433 1,19-20,35-37,41-46,98-100,103-118,279,315-316,465-481,516-519,521-539
+  s_b1d061ec182ac5::t_60222d2080454c 4,21,28-34,47-58,92,123-134
+  s_b1d061ec182ac5::t_5b74f7cc94bd72 75-76,78
+engine/crates/mcgo_mesh/src/light.rs
+  s_b1d061ec182ac5::t_9259db6f10585e 189-233,247-355,357-387,399-412
+  s_b1d061ec182ac5::t_8e553a360b8d23 1-115,117-180,182-188,234-246
+  s_b1d061ec182ac5::t_c1cee28ad63793 116,181,356,388-398
+openspec/changes/m4p-rust-engine-mesh/tasks.md
+  s_b1d061ec182ac5::t_0ed63595df7012 11
+engine/crates/mcgo_mesh/src/lib.rs
+  s_b1d061ec182ac5::t_9259db6f10585e 2
+engine/crates/mcgo_mesh/src/input.rs
+  s_b1d061ec182ac5::t_8e553a360b8d23 319
+  s_b1d061ec182ac5::t_a8ab0481dc2396 344-348
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.21",
+  "base_commit_sha": "88e92f74217c6b6b04d9bae9c315068540ff5a01",
+  "prompts": {},
+  "sessions": {
+    "s_b1d061ec182ac5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fb3c8-79e9-70c1-8c00-86412dd3809b",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "chenyang <904852749@qq.com>"
+    }
+  }
+}
