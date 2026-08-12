@@ -1,0 +1,41 @@
+engine/crates/mcgo_mesh/src/lib.rs
+  s_b1d061ec182ac5::t_530c9c7fea7597 4
+  s_b1d061ec182ac5::t_81bbe184efbdae 2
+engine/crates/mcgo_mesh/src/quad.rs
+  s_b1d061ec182ac5::t_d41f76579cabf2 1-50
+  s_b1d061ec182ac5::t_530c9c7fea7597 51-79
+engine/crates/mcgo_mesh/src/greedy.rs
+  s_b1d061ec182ac5::t_18ef7e8be19f9c 130,196
+  s_b1d061ec182ac5::t_81bbe184efbdae 177-195,197-379
+  s_b1d061ec182ac5::t_ff9287a16d0fb6 1-129,131-176
+  s_b1d061ec182ac5::t_2320e7b2fbe411 380-381
+engine/crates/mcgo_mesh/src/ffi.rs
+  s_b1d061ec182ac5::t_d83ae1e3cb4ca5 287,292,294,725-769,771-772,775,777
+  s_b1d061ec182ac5::t_7f2f69820d48c7 258,261-262
+  s_b1d061ec182ac5::t_190b57c0f01281 197-204
+  s_b1d061ec182ac5::t_47631e7837dba9 230-255
+  s_b1d061ec182ac5::t_1ed62902b0de8b 256-257,259-260,263-286,289
+  s_b1d061ec182ac5::t_fccd584214ced0 703-724
+  s_b1d061ec182ac5::t_aca50b10d1a97b 5,119,121,125-126,128-131,133-140,145,148-150,153-157,163-171
+  s_b1d061ec182ac5::t_18ef7e8be19f9c 3,158-160
+  s_b1d061ec182ac5::t_660bdd19f62753 48-62
+  s_b1d061ec182ac5::t_9a827e701e8afb 192-193,205-207,288,290-291,293,770,773-774,776
+openspec/changes/m4p-rust-engine-mesh/tasks.md
+  s_b1d061ec182ac5::t_76b9d5368a5508 15
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.21",
+  "base_commit_sha": "929867ebab8821ff32a3ae5b6187a4819e123084",
+  "prompts": {},
+  "sessions": {
+    "s_b1d061ec182ac5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fb3c8-79e9-70c1-8c00-86412dd3809b",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "chenyang <904852749@qq.com>"
+    }
+  }
+}
