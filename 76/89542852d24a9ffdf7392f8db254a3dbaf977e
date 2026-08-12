@@ -1,0 +1,25 @@
+docs/superpowers/plans/2026-08-12-rust-engine-mesh.md
+  s_b1d061ec182ac5::t_3734e3bc18d8db 1400
+openspec/changes/m4p-rust-engine-mesh/specs/rust-engine-mesh/spec.md
+  s_b1d061ec182ac5::t_3734e3bc18d8db 15-22
+openspec/changes/m4p-rust-engine-mesh/design.md
+  s_b1d061ec182ac5::t_3734e3bc18d8db 60,72,79
+openspec/changes/m4p-rust-engine-mesh/tasks.md
+  s_b1d061ec182ac5::t_3734e3bc18d8db 31
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.21",
+  "base_commit_sha": "7689542852d24a9ffdf7392f8db254a3dbaf977e",
+  "prompts": {},
+  "sessions": {
+    "s_b1d061ec182ac5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fb3c8-79e9-70c1-8c00-86412dd3809b",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "chenyang <904852749@qq.com>"
+    }
+  }
+}
