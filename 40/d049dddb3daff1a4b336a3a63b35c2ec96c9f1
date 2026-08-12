@@ -1,0 +1,23 @@
+internal/mesh/native_parity_test.go
+  s_b1d061ec182ac5::t_59ca3896d7ee52 15,20,28-34
+  s_b1d061ec182ac5::t_31f147c935a82f 35
+internal/mesh/greedy_test.go
+  s_b1d061ec182ac5::t_59ca3896d7ee52 288,298-302
+  s_b1d061ec182ac5::t_1eed4cb002a0fc 34
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.21",
+  "base_commit_sha": "40d049dddb3daff1a4b336a3a63b35c2ec96c9f1",
+  "prompts": {},
+  "sessions": {
+    "s_b1d061ec182ac5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fb3c8-79e9-70c1-8c00-86412dd3809b",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "chenyang <904852749@qq.com>"
+    }
+  }
+}
