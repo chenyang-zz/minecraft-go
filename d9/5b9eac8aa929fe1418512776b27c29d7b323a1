@@ -1,0 +1,43 @@
+README.md
+  s_b1d061ec182ac5::t_213ee31a2b3bc7 7-8,13,46-47,54,56-58
+Makefile
+  s_b1d061ec182ac5::t_ff23720c24a47c 9,12-17,43,50-51,56-58,69
+  s_b1d061ec182ac5::t_f391944ac18268 5-6,23,25,29-31,41,44-46,72
+  s_b1d061ec182ac5::t_c7d6c8fbe3df69 42
+openspec/config.yaml
+  s_b1d061ec182ac5::t_8c20d34c023d53 6
+scripts/agent-hooks/guard.mjs
+  s_b1d061ec182ac5::t_479ff03784b1a1 94-107
+  s_b1d061ec182ac5::t_f391944ac18268 322-324
+  s_b1d061ec182ac5::t_1be429010ff408 231,236,285,287,293,312-321,325-327,329-333,348-352,359,364-373,377
+CLAUDE.md
+  s_b1d061ec182ac5::t_213ee31a2b3bc7 7,15,46
+openspec/changes/m4p-rust-engine-mesh/tasks.md
+  s_b1d061ec182ac5::t_95ffe8a47501a6 27
+AGENTS.md
+  s_b1d061ec182ac5::t_213ee31a2b3bc7 7,15,46
+.github/workflows/ci.yml
+  s_b1d061ec182ac5::t_f391944ac18268 21
+  s_b1d061ec182ac5::t_8be5b08982f9d7 19-20,22-31,54-56
+scripts/agent-hooks/guard.test.mjs
+  s_b1d061ec182ac5::t_1d242c73e0c0ba 70,72,75
+  s_b1d061ec182ac5::t_4a9bb9f68b6c1e 4-8,10,56-59,93-94,128-153
+  s_b1d061ec182ac5::t_34c36bb42b4cf1 9,60-69,71,73-74,76-92
+  s_b1d061ec182ac5::t_d7d31cb84a15b3 154
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.21",
+  "base_commit_sha": "d95b9eac8aa929fe1418512776b27c29d7b323a1",
+  "prompts": {},
+  "sessions": {
+    "s_b1d061ec182ac5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fb3c8-79e9-70c1-8c00-86412dd3809b",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "chenyang <904852749@qq.com>"
+    }
+  }
+}
