@@ -1,0 +1,22 @@
+engine/crates/mcgo_mesh/src/ffi.rs
+  s_b1d061ec182ac5::t_3951501fc903c0 22-25,53-55,67
+  s_b1d061ec182ac5::t_af203f03fb2f7e 95,121-132
+  s_b1d061ec182ac5::t_ea2862086ad2c7 133,135-176
+  s_b1d061ec182ac5::t_033ef161ec2210 134
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.21",
+  "base_commit_sha": "bdb78cdd2b765671f82fdd8b76a4b2598bdea3bc",
+  "prompts": {},
+  "sessions": {
+    "s_b1d061ec182ac5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fb3c8-79e9-70c1-8c00-86412dd3809b",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "chenyang <904852749@qq.com>"
+    }
+  }
+}
