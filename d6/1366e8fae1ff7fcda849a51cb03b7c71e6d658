@@ -1,0 +1,42 @@
+internal/mesh/native_abi.go
+  s_b1d061ec182ac5::t_27953e90f35a1b 1-16
+internal/mesh/native_abi_test.go
+  s_b1d061ec182ac5::t_483673aa88d8c9 1-11
+.gitignore
+  s_b1d061ec182ac5::t_27953e90f35a1b 15
+engine/crates/mcgo_mesh/Cargo.toml
+  s_b1d061ec182ac5::t_27953e90f35a1b 1-8
+engine/rust-toolchain.toml
+  s_b1d061ec182ac5::t_27953e90f35a1b 1-4
+engine/include/mcgo_engine.h
+  s_b1d061ec182ac5::t_27953e90f35a1b 1-11
+engine/Cargo.toml
+  s_b1d061ec182ac5::t_27953e90f35a1b 1-6
+engine/crates/mcgo_mesh/src/ffi.rs
+  s_b1d061ec182ac5::t_27953e90f35a1b 1-16
+Makefile
+  s_b1d061ec182ac5::t_27953e90f35a1b 4-5,10,30-31
+  s_b1d061ec182ac5::t_1acd57b17065b8 32
+engine/crates/mcgo_mesh/src/lib.rs
+  s_b1d061ec182ac5::t_27953e90f35a1b 1
+openspec/changes/m4p-rust-engine-mesh/tasks.md
+  s_b1d061ec182ac5::t_6c12b34759dc48 3
+engine/Cargo.lock
+  s_b1d061ec182ac5::t_34e700e6934352 1-7
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.21",
+  "base_commit_sha": "d61366e8fae1ff7fcda849a51cb03b7c71e6d658",
+  "prompts": {},
+  "sessions": {
+    "s_b1d061ec182ac5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fb3c8-79e9-70c1-8c00-86412dd3809b",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "chenyang <904852749@qq.com>"
+    }
+  }
+}
