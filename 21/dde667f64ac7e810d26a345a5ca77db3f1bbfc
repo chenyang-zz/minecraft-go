@@ -1,0 +1,37 @@
+internal/mesh/greedy_oracle_test.go
+  s_b1d061ec182ac5::t_b6ddfbb2999946 1-17,19-111,113-148
+  s_b1d061ec182ac5::t_8e0d08aa8c69ae 18,112
+internal/mesh/native.go
+  s_b1d061ec182ac5::t_5002fb3d0c1547 1-53
+internal/mesh/native_abi.go
+  s_b1d061ec182ac5::t_5002fb3d0c1547 31-49,55-58,61
+internal/mesh/light_oracle_test.go
+  s_b1d061ec182ac5::t_c3066d9227be48 25
+  s_b1d061ec182ac5::t_8e0d08aa8c69ae 33
+  s_b1d061ec182ac5::t_b6ddfbb2999946 1-24,26-32,34-293
+internal/mesh/light_internal_test.go
+  s_b1d061ec182ac5::t_5002fb3d0c1547 24-46,156
+  s_b1d061ec182ac5::t_75bfb82c7c96bb 4-5,12-13,15-22
+  s_b1d061ec182ac5::t_0804bc90e7817a 14
+  s_b1d061ec182ac5::t_e34ee4cda9197e 23
+internal/mesh/native_input.go
+  s_b1d061ec182ac5::t_5002fb3d0c1547 46
+openspec/changes/m4p-rust-engine-mesh/tasks.md
+  s_b1d061ec182ac5::t_fdf0252bbe6730 19
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.21",
+  "base_commit_sha": "21dde667f64ac7e810d26a345a5ca77db3f1bbfc",
+  "prompts": {},
+  "sessions": {
+    "s_b1d061ec182ac5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fb3c8-79e9-70c1-8c00-86412dd3809b",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "chenyang <904852749@qq.com>"
+    }
+  }
+}
