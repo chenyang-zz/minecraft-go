@@ -1,0 +1,445 @@
+docs/superpowers/plans/2026-08-10-m4o-responsibility-oriented-code-organization.md
+  s_b1d061ec182ac5::t_cc1900d23a3e2f 23,1905-1916,1922
+cmd/mcgo/app_lifecycle.go
+  s_b1d061ec182ac5::t_f52841ace6f5a5 36-41,102-103,107
+cmd/mcgo/capture.go
+  s_b1d061ec182ac5::t_7958d47231e436 187-188,284-327
+internal/storage/chunk_codec_helpers_test.go
+  s_b1d061ec182ac5::t_a9e6e39a907dcf 96,99-100
+  s_b1d061ec182ac5::t_df5fbb5196cc5e 101
+cmd/mcgo/app_dependencies.go
+  s_b1d061ec182ac5::t_f52841ace6f5a5 31-34
+  s_b1d061ec182ac5::t_ca869006518756 19-30
+internal/render/hud/atlas.go
+  s_b1d061ec182ac5::t_3a7be85a949221 15,23
+openspec/changes/m4o-responsibility-oriented-code-organization/proposal.md
+  s_b1d061ec182ac5::t_38d14efbeac71f 13,38
+cmd/mcgo/app_render.go
+  s_b1d061ec182ac5::t_f52841ace6f5a5 23-46
+internal/storage/chunk_codec_roundtrip_test.go
+  s_b1d061ec182ac5::t_a9e6e39a907dcf 8,40-69
+  s_b1d061ec182ac5::t_0b48464923e026 70-71
+openspec/changes/m4o-responsibility-oriented-code-organization/design.md
+  s_b1d061ec182ac5::t_7b77d49e514fa2 132-163
+  s_b1d061ec182ac5::t_68c15e2a40cc93 184,197,206
+cmd/mcgo/benchmark_scenario_test.go
+  s_b1d061ec182ac5::t_6a1c09c96b2654 189-200
+cmd/mcgo/app.go
+  s_b1d061ec182ac5::t_f52841ace6f5a5 20-22,42-60,67-78,106-107
+cmd/mcgo/app_frame.go
+  s_b1d061ec182ac5::t_f52841ace6f5a5 49-50,59-60,89-92,104,108,157,174,179-180,188-193,207-208
+internal/gfx/wgpu_pipeline.go
+  s_b1d061ec182ac5::t_3a7be85a949221 150
+internal/render/hud/renderer_test.go
+  s_b1d061ec182ac5::t_3a7be85a949221 155,160
+internal/network/message_container.go
+  s_b1d061ec182ac5::t_fdbe5c18a24418 91-93,180-202
+internal/render/hud/layout.go
+  s_b1d061ec182ac5::t_3a7be85a949221 38
+internal/network/codec_inventory_test.go
+  s_b1d061ec182ac5::t_fdbe5c18a24418 28
+internal/render/hud/container_test.go
+  s_b1d061ec182ac5::t_3a7be85a949221 16-21,29-30,40-41,43,91-105,119-120
+cmd/mcgo/app_startup.go
+  s_b1d061ec182ac5::t_f52841ace6f5a5 91-103,278,326-337,369-376
+cmd/mcgo/app_messages.go
+  s_b1d061ec182ac5::t_f52841ace6f5a5 56
+internal/server/tcp_restart_integration_test.go
+  s_b1d061ec182ac5::t_6506ee7be6e92c 12,25-40,224-231,246-262,270-272,328-329,337-340
+internal/render/hud/container.go
+  s_b1d061ec182ac5::t_3a7be85a949221 9-11,32,40-41,236
+internal/server/furnace_tcp_integration_test.go
+  s_b1d061ec182ac5::t_a2965c32b3f2ac 88-151
+internal/storage/chunk_codec_container.go
+  s_b1d061ec182ac5::t_a9e6e39a907dcf 38-39,138-139
+cmd/mcgo/app_render_test.go
+  s_b1d061ec182ac5::t_6a1c09c96b2654 246,685-709
+  s_b1d061ec182ac5::t_2b2b60060d6e9b 23,64-245
+  s_b1d061ec182ac5::t_56c332d92b2789 275-277,283-285,298,301,312-313,315,342-346,348-377,384,387-392,402-445,449,455,475-477,481-487
+  s_b1d061ec182ac5::t_ebf604aa3e716f 247
+internal/network/codec_golden_test.go
+  s_b1d061ec182ac5::t_fdbe5c18a24418 22,60-61
+cmd/mcgo/app_input_test.go
+  s_b1d061ec182ac5::t_6a1c09c96b2654 841-842
+internal/gfx/wgpu_convert.go
+  s_b1d061ec182ac5::t_3a7be85a949221 130-136
+cmd/mcgo/capture_scene.go
+  s_b1d061ec182ac5::t_70b5d24c0864c3 157-243
+internal/server/player_persistence_snapshot.go
+  s_b1d061ec182ac5::t_9472a341cc4d46 17,78,84-98
+  s_b1d061ec182ac5::t_f7102cc909ae60 99-100
+internal/server/player_persistence_lifecycle_test.go
+  s_b1d061ec182ac5::t_9472a341cc4d46 14-146
+internal/storage/chunk_codec.go
+  s_b1d061ec182ac5::t_a9e6e39a907dcf 13
+cmd/mcgo/app_connection_test.go
+  s_b1d061ec182ac5::t_6a1c09c96b2654 254-257
+internal/render/hud/atlas_test.go
+  s_b1d061ec182ac5::t_3a7be85a949221 19-22
+openspec/changes/m4o-responsibility-oriented-code-organization/specs/repository-code-organization/spec.md
+  s_b1d061ec182ac5::t_6e2d477d05db4a 24-31
+openspec/changes/m4o-responsibility-oriented-code-organization/tasks.md
+  s_b1d061ec182ac5::t_11330ad0942894 79
+AGENTS.md
+  s_b1d061ec182ac5::t_35a8b7836c0b4b 7
+CLAUDE.md
+  s_b1d061ec182ac5::t_feb73a85dc60f5 7
+README.md
+  s_b1d061ec182ac5::t_bfa33339a3aab0 5,112,148,207,214,216,218
+cmd/mcgo/capture_oak_grove.go
+  s_b1d061ec182ac5::t_50cfaa4ee4424c 1-69
+cmd/mcgo/capture_oak_grove_test.go
+  s_b1d061ec182ac5::t_9d2e0df5858ddc 1-107
+cmd/mcgo/capture_scene_test.go
+  s_b1d061ec182ac5::t_c3196e3c8bfab8 15,58-291,377-384,386,451-460
+cmd/mcgo/damage_feedback.go
+  s_b1d061ec182ac5::t_b313159e197f6e 1-50
+cmd/mcgo/damage_feedback_test.go
+  s_b1d061ec182ac5::t_4c49b63b592a03 1-160
+cmd/mcgo/multiplayer_benchmark.go
+  s_b1d061ec182ac5::t_d127acf8eef799 60
+cmd/mcgo/target_block.go
+  s_b1d061ec182ac5::t_b0da49a7d701e8 1-47
+cmd/mcgo/target_block_test.go
+  s_b1d061ec182ac5::t_89c701f92e3fcb 1-210
+cmd/mcgod/main.go
+  s_b1d061ec182ac5::t_659b795b51a512 28-33,43-47,58-59,79-88,91,117-118,130-133,178-180
+cmd/mcgod/main_test.go
+  s_b1d061ec182ac5::t_2b9d484dd1611c 9,83-246
+cmd/mcgod/material_migration.go
+  s_b1d061ec182ac5::t_1f24383b0dda0a 1-416
+cmd/mcgod/material_migration_test.go
+  s_b1d061ec182ac5::t_5189611bc55624 1-931
+docs/notes/lan-server.md
+  s_b1d061ec182ac5::t_9cd8a92d82d5e7 40-41,52
+docs/superpowers/plans/2026-08-09-common-block-materials.md
+  s_b1d061ec182ac5::t_4519aad89f4d9f 1-1138
+docs/superpowers/plans/2026-08-09-confirmed-damage-feedback.md
+  s_b1d061ec182ac5::t_2065f11de18d38 1-1146
+docs/superpowers/plans/2026-08-09-material-processing-loop.md
+  s_b1d061ec182ac5::t_ddf44c6205ba95 1-317
+docs/superpowers/plans/2026-08-09-natural-material-generation.md
+  s_b1d061ec182ac5::t_4b2bf7e9c2415b 1-346
+docs/superpowers/plans/2026-08-09-target-block-feedback.md
+  s_b1d061ec182ac5::t_74e8b9149d9aac 1-298
+docs/superpowers/specs/2026-08-09-common-block-materials-design.md
+  s_b1d061ec182ac5::t_8cfaeeac25c09d 1-212
+docs/superpowers/specs/2026-08-09-confirmed-damage-feedback-design.md
+  s_b1d061ec182ac5::t_e8cb9311db41da 1-222
+docs/superpowers/specs/2026-08-09-parallel-material-world-and-target-feedback-design.md
+  s_b1d061ec182ac5::t_f73e796789bd33 1-211
+docs/superpowers/specs/2026-08-10-parallel-building-world-wave-design.md
+  s_b1d061ec182ac5::t_64c2dcb4530efd 1-117
+internal/assets/atlas.go
+  s_b1d061ec182ac5::t_21cacc13642514 25-29,45-61
+internal/assets/atlas_test.go
+  s_b1d061ec182ac5::t_2673db7f34f963 26-61
+internal/assets/blocks.go
+  s_b1d061ec182ac5::t_f52d00c785f374 22-37,61-76,82-93,119-152
+internal/assets/blocks_test.go
+  s_b1d061ec182ac5::t_ad529ba4b00c81 12-39,75-126
+internal/assets/procedural.go
+  s_b1d061ec182ac5::t_adf88e56439ea2 56-60,66,68,75,77,175-400,417-429
+internal/assets/procedural_test.go
+  s_b1d061ec182ac5::t_9fb97c4558e9ac 20-25,82-270,404-510
+internal/client/furnace_test.go
+  s_b1d061ec182ac5::t_435957018ff0df 54-79,118-143,145
+internal/core/block.go
+  s_b1d061ec182ac5::t_76b8e05eb76c0c 42-55,58-62
+internal/core/block_name.go
+  s_b1d061ec182ac5::t_93764016481aa2 1-16
+internal/core/block_name_test.go
+  s_b1d061ec182ac5::t_23e9b6f7b51aa9 1-24
+internal/core/chest_test.go
+  s_b1d061ec182ac5::t_ee078efe55f77d 21-23
+internal/core/item.go
+  s_b1d061ec182ac5::t_079b850804c232 27-40,161-188,198-201,261-288
+internal/core/item_test.go
+  s_b1d061ec182ac5::t_d61d793787f30a 23-64
+internal/core/light_block_test.go
+  s_b1d061ec182ac5::t_fe8b7d52f905b8 9-11,32-33,35-45
+internal/core/recipe.go
+  s_b1d061ec182ac5::t_b89a4474e33a48 19-22,64-73
+internal/core/recipe_test.go
+  s_b1d061ec182ac5::t_f01c4d37b8d6e4 377-480
+internal/core/smelting.go
+  s_b1d061ec182ac5::t_1ebf04a68b1dbb 1-15
+internal/core/smelting_test.go
+  s_b1d061ec182ac5::t_272bcc164a7566 1-27
+internal/gfx/gfx.go
+  s_b1d061ec182ac5::t_fafad05221246c 85,95-96
+internal/gfx/wgpu_test.go
+  s_b1d061ec182ac5::t_f2c4bff5499fbc 46-54
+internal/mesh/greedy.go
+  s_b1d061ec182ac5::t_ed37902e372bff 8,54
+internal/mesh/greedy_test.go
+  s_b1d061ec182ac5::t_1a01969ffd29c6 6,15-17,28-37,104-115,195-271,285,288,290-291
+internal/mesh/light_internal_test.go
+  s_b1d061ec182ac5::t_4bb0a03c1e2000 13-15,45-46
+internal/mesh/quad_test.go
+  s_b1d061ec182ac5::t_360024dbfcd375 6,11-16
+internal/network/benchmark_test.go
+  s_b1d061ec182ac5::t_88e8dba99d9f92 276,278-280,282
+internal/network/chunk_codec.go
+  s_b1d061ec182ac5::t_8ce1281b3b802a 394
+internal/network/chunk_codec_test.go
+  s_b1d061ec182ac5::t_d23062c36b66f4 87,97-98,402
+internal/network/drop_test.go
+  s_b1d061ec182ac5::t_84ab2f58283b7b 142-144
+internal/network/furnace_test.go
+  s_b1d061ec182ac5::t_0e3717697d580e 114-135,178,180,182-187
+internal/network/memory.go
+  s_b1d061ec182ac5::t_593461123c81cd 83
+internal/network/packet.go
+  s_b1d061ec182ac5::t_c3c717c55aff01 10-11
+internal/network/packet_test.go
+  s_b1d061ec182ac5::t_c684ebb8f02e35 83-84
+internal/network/snapshot.go
+  s_b1d061ec182ac5::t_9f9a52fe707673 39,67,106-111,205,227
+internal/network/snapshot_test.go
+  s_b1d061ec182ac5::t_9c54fc1c7aba4e 117-156,208,210
+internal/network/transport_consistency_test.go
+  s_b1d061ec182ac5::t_5db91c3fa09752 6,13-20,22,60,87,121,134-223
+internal/network/worldtime_test.go
+  s_b1d061ec182ac5::t_a64ef08fd2d747 10-12,16-17,26
+internal/physics/collision_test.go
+  s_b1d061ec182ac5::t_2ede396b914695 84-92
+internal/render/block_outline.go
+  s_b1d061ec182ac5::t_416a3c879bee0d 1-186
+internal/render/block_outline_test.go
+  s_b1d061ec182ac5::t_7c937a82385378 1-263
+internal/render/damage_overlay.go
+  s_b1d061ec182ac5::t_3fa6efa6842000 1-95
+internal/render/damage_overlay_test.go
+  s_b1d061ec182ac5::t_a8bf54fba2778c 1-175
+internal/render/dynamic_upload_test.go
+  s_b1d061ec182ac5::t_0c3c1e1a53e5ca 82-86,94,109-110
+internal/render/multiplayer_bench_test.go
+  s_b1d061ec182ac5::t_79401180346865 44
+internal/render/name_tag.go
+  s_b1d061ec182ac5::t_a14b2290d5a090 17
+internal/render/name_tag_test.go
+  s_b1d061ec182ac5::t_d1b1d4a283eb89 67-69,71,73,81,84,90,205
+internal/render/shader/damage_overlay.wgsl
+  s_b1d061ec182ac5::t_a5511fe34797ef 1-39
+internal/render/shader/terrain.wgsl
+  s_b1d061ec182ac5::t_bf488e185b920a 26-31,85,94
+internal/render/terrain_shader_test.go
+  s_b1d061ec182ac5::t_fce962f6d35e58 1-20
+internal/server/furnace_publication_test.go
+  s_b1d061ec182ac5::t_c2879acb3707dd 222-299,303-318,320-325,330-333,354-355,364-366,368-389
+internal/server/material_processing_integration_test.go
+  s_b1d061ec182ac5::t_a366a6d06faadb 1-306
+internal/server/persistence_integration_test.go
+  s_b1d061ec182ac5::t_d0a826e5345759 28,40-49,52-56,81-96,604-607,617-622,627-641,734-779
+internal/sim/furnace.go
+  s_b1d061ec182ac5::t_34971b92348853 55-56,80,87-91,93-94,229,232-237,239-241,248-254
+internal/sim/furnace_inventory_test.go
+  s_b1d061ec182ac5::t_427eda06ad29b6 57,65-66,132-231
+internal/sim/furnace_test.go
+  s_b1d061ec182ac5::t_5054ce4419dff6 11-29,31-37,39,63-66,68-82,86-110,138,140-142,144-150,154-156,161-163,169-179,181-185,187-192
+internal/sim/interaction_test.go
+  s_b1d061ec182ac5::t_6e5097b24d7575 95-102,121-123
+internal/sim/mining.go
+  s_b1d061ec182ac5::t_4a1d5d81ca97ae 43-44,46-49
+internal/sim/mining_test.go
+  s_b1d061ec182ac5::t_fca9659b249574 55-84,318-321
+internal/storage/backup.go
+  s_b1d061ec182ac5::t_cc3b9780977e1a 1-312
+internal/storage/backup_test.go
+  s_b1d061ec182ac5::t_2c07ded5865d4a 1-439
+internal/storage/chunk_chest_test.go
+  s_b1d061ec182ac5::t_aeaf6104d809e5 51-52,128,132,136,140-149,161-184
+internal/storage/chunk_codec_fuzz_test.go
+  s_b1d061ec182ac5::t_0761dbc9f13239 22
+internal/storage/chunk_container_height_test.go
+  s_b1d061ec182ac5::t_557cd5ce283255 1-43
+internal/storage/chunk_furnace_test.go
+  s_b1d061ec182ac5::t_6e5de2d74ce084 52-62,71-72,269-271
+internal/storage/chunk_keys.go
+  s_b1d061ec182ac5::t_df87a64d6364e2 1-130
+internal/storage/chunk_keys_test.go
+  s_b1d061ec182ac5::t_66b8bf755a6722 1-188
+internal/storage/chunk_light_block_test.go
+  s_b1d061ec182ac5::t_74e1e8f7745fa1 12,17,22,27-29,43,47,51-52,55,58,62,67
+internal/storage/migration.go
+  s_b1d061ec182ac5::t_7d932fa57de379 49-52
+internal/storage/migration_test.go
+  s_b1d061ec182ac5::t_b037d2b716d5d7 13-49,51,53-60
+internal/storage/player_codec.go
+  s_b1d061ec182ac5::t_957bf55caf6c0c 13,243
+internal/storage/player_codec_test.go
+  s_b1d061ec182ac5::t_c4cc4452170f1b 7,17-20,50-51,67,75-77,79-81,86,91,135-156,161,167,171-172
+internal/storage/player_migration.go
+  s_b1d061ec182ac5::t_ac947ca38ece35 51-52
+internal/storage/player_migration_test.go
+  s_b1d061ec182ac5::t_1bd44d3baaf36b 4-5,11-32
+internal/world/furnace.go
+  s_b1d061ec182ac5::t_aa4a6ce3ba1813 36-38,41-45,47-62
+internal/world/furnace_test.go
+  s_b1d061ec182ac5::t_2a35ecc129bec6 123-182
+internal/world/snapshot.go
+  s_b1d061ec182ac5::t_c1571904cae9eb 60,92,138-143,156
+internal/world/snapshot_test.go
+  s_b1d061ec182ac5::t_2b37d67cdd0bfa 48-53,235-274
+internal/worldgen/generator.go
+  s_b1d061ec182ac5::t_e03aab65e4df6d 27-40,61-69,83,96-123,143
+internal/worldgen/generator_test.go
+  s_b1d061ec182ac5::t_24f000c28ca96c 79-80,83-85,140-146
+internal/worldgen/material_test.go
+  s_b1d061ec182ac5::t_95926ebc12b63a 1-56
+internal/worldgen/ore_test.go
+  s_b1d061ec182ac5::t_2b19fa2fa11eca 88-94
+internal/worldgen/testdata/golden_seed42.txt
+  s_b1d061ec182ac5::t_d8b6b88092a412 1-4
+internal/worldgen/tree.go
+  s_b1d061ec182ac5::t_7283ad6132abac 1-138
+internal/worldgen/tree_test.go
+  s_b1d061ec182ac5::t_1408adebf3c8b1 1-291
+openspec/changes/archive/2026-08-09-common-block-materials/design.md
+  s_b1d061ec182ac5::t_d5ce485bb0fab5 1-103
+openspec/changes/archive/2026-08-09-common-block-materials/proposal.md
+  s_b1d061ec182ac5::t_07626d3df546d7 1-29
+openspec/changes/archive/2026-08-09-common-block-materials/specs/common-block-materials/spec.md
+  s_b1d061ec182ac5::t_8ac56c2a2def8e 1-98
+openspec/changes/archive/2026-08-09-common-block-materials/specs/visual-verification/spec.md
+  s_b1d061ec182ac5::t_04047c21213e4e 1-42
+openspec/changes/archive/2026-08-09-common-block-materials/specs/voxel-visual-presentation/spec.md
+  s_b1d061ec182ac5::t_27a990add90424 1-63
+openspec/changes/archive/2026-08-09-common-block-materials/tasks.md
+  s_b1d061ec182ac5::t_06ee90e6ca9495 1-39
+openspec/changes/archive/2026-08-09-confirmed-damage-feedback/.openspec.yaml
+  s_b1d061ec182ac5::t_037422df9da995 1-2
+openspec/changes/archive/2026-08-09-confirmed-damage-feedback/design.md
+  s_b1d061ec182ac5::t_4c553929bbaf66 1-28
+openspec/changes/archive/2026-08-09-confirmed-damage-feedback/proposal.md
+  s_b1d061ec182ac5::t_ef4a73f5aac71b 1-25
+openspec/changes/archive/2026-08-09-confirmed-damage-feedback/specs/authoritative-health/spec.md
+  s_b1d061ec182ac5::t_c1ee3d3f8a466e 1-60
+openspec/changes/archive/2026-08-09-confirmed-damage-feedback/tasks.md
+  s_b1d061ec182ac5::t_2d3514661bc838 1-21
+openspec/changes/archive/2026-08-09-m4n-static-block-light/.openspec.yaml
+  s_b1d061ec182ac5::t_2774dd4c63c7cb 1-2
+openspec/changes/archive/2026-08-09-material-processing-loop/.openspec.yaml
+  s_b1d061ec182ac5::t_b71cb1f4c32f7b 1-2
+openspec/changes/archive/2026-08-09-material-processing-loop/design.md
+  s_b1d061ec182ac5::t_27cb992859f930 1-49
+openspec/changes/archive/2026-08-09-material-processing-loop/proposal.md
+  s_b1d061ec182ac5::t_6499951b1ffbe1 1-26
+openspec/changes/archive/2026-08-09-material-processing-loop/specs/authoritative-crafting/spec.md
+  s_b1d061ec182ac5::t_b1f44f1c64a608 1-37
+openspec/changes/archive/2026-08-09-material-processing-loop/specs/authoritative-furnaces/spec.md
+  s_b1d061ec182ac5::t_4fdfa41c16ba28 1-95
+openspec/changes/archive/2026-08-09-material-processing-loop/specs/voxel-visual-presentation/spec.md
+  s_b1d061ec182ac5::t_29f5d1e8bf2bac 1-13
+openspec/changes/archive/2026-08-09-material-processing-loop/tasks.md
+  s_b1d061ec182ac5::t_2a2ab8b351f7bd 1-31
+openspec/changes/archive/2026-08-09-natural-material-generation/.openspec.yaml
+  s_b1d061ec182ac5::t_ff396beb3d36a5 1-2
+openspec/changes/archive/2026-08-09-natural-material-generation/design.md
+  s_b1d061ec182ac5::t_e13ce4c3b39102 1-73
+openspec/changes/archive/2026-08-09-natural-material-generation/proposal.md
+  s_b1d061ec182ac5::t_088b7998cbd9cc 1-27
+openspec/changes/archive/2026-08-09-natural-material-generation/specs/natural-material-generation/spec.md
+  s_b1d061ec182ac5::t_a529b17ff2a08d 1-91
+openspec/changes/archive/2026-08-09-natural-material-generation/tasks.md
+  s_b1d061ec182ac5::t_1743e7c665cfe4 1-35
+openspec/changes/archive/2026-08-09-target-block-feedback/.openspec.yaml
+  s_b1d061ec182ac5::t_105787072aa674 1-2
+openspec/changes/archive/2026-08-09-target-block-feedback/design.md
+  s_b1d061ec182ac5::t_06938c3dafcd07 1-54
+openspec/changes/archive/2026-08-09-target-block-feedback/proposal.md
+  s_b1d061ec182ac5::t_78a50d483f8ca2 1-27
+openspec/changes/archive/2026-08-09-target-block-feedback/specs/visual-verification/spec.md
+  s_b1d061ec182ac5::t_d630b82f4ad050 1-96
+openspec/changes/archive/2026-08-09-target-block-feedback/specs/voxel-visual-presentation/spec.md
+  s_b1d061ec182ac5::t_6df63ed0c5cbdb 1-52
+openspec/changes/archive/2026-08-09-target-block-feedback/tasks.md
+  s_b1d061ec182ac5::t_220735e4611003 1-33
+openspec/changes/archive/2026-08-10-deterministic-oak-trees/.openspec.yaml
+  s_b1d061ec182ac5::t_40197ceb88c584 1-2
+openspec/changes/archive/2026-08-10-deterministic-oak-trees/design.md
+  s_b1d061ec182ac5::t_cd40491ac77b2e 1-60
+openspec/changes/archive/2026-08-10-deterministic-oak-trees/proposal.md
+  s_b1d061ec182ac5::t_c513d22439bc2e 1-26
+openspec/changes/archive/2026-08-10-deterministic-oak-trees/specs/deterministic-tree-generation/spec.md
+  s_b1d061ec182ac5::t_cbd6bc0bff8baa 1-59
+openspec/changes/archive/2026-08-10-deterministic-oak-trees/specs/visual-verification/spec.md
+  s_b1d061ec182ac5::t_58c18c779c02f0 1-70
+openspec/changes/archive/2026-08-10-deterministic-oak-trees/tasks.md
+  s_b1d061ec182ac5::t_0d2f2bac92615f 1-18
+openspec/changes/archive/2026-08-10-fix-container-world-y/.openspec.yaml
+  s_b1d061ec182ac5::t_6f54f0dc8a734e 1-2
+openspec/changes/archive/2026-08-10-fix-container-world-y/design.md
+  s_b1d061ec182ac5::t_8cf3044ba5c47c 1-43
+openspec/changes/archive/2026-08-10-fix-container-world-y/proposal.md
+  s_b1d061ec182ac5::t_1c0b6ed790a394 1-32
+openspec/changes/archive/2026-08-10-fix-container-world-y/specs/authoritative-chests/spec.md
+  s_b1d061ec182ac5::t_a994f863332807 1-13
+openspec/changes/archive/2026-08-10-fix-container-world-y/specs/authoritative-furnaces/spec.md
+  s_b1d061ec182ac5::t_436b2de41e1d9d 1-13
+openspec/changes/archive/2026-08-10-fix-container-world-y/tasks.md
+  s_b1d061ec182ac5::t_8987245e831022 1-19
+openspec/changes/archive/2026-08-10-light-block-recipe/.openspec.yaml
+  s_b1d061ec182ac5::t_767a304bce057d 1-2
+openspec/changes/archive/2026-08-10-light-block-recipe/design.md
+  s_b1d061ec182ac5::t_42343578af9aa2 1-46
+openspec/changes/archive/2026-08-10-light-block-recipe/proposal.md
+  s_b1d061ec182ac5::t_3d7f9e1f9210bb 1-29
+openspec/changes/archive/2026-08-10-light-block-recipe/specs/authoritative-crafting/spec.md
+  s_b1d061ec182ac5::t_858a61739b90c1 1-51
+openspec/changes/archive/2026-08-10-light-block-recipe/specs/static-block-light/spec.md
+  s_b1d061ec182ac5::t_3d37fa0ea58a83 1-39
+openspec/changes/archive/2026-08-10-light-block-recipe/specs/voxel-visual-presentation/spec.md
+  s_b1d061ec182ac5::t_f29de8052bd75a 1-16
+openspec/changes/archive/2026-08-10-light-block-recipe/tasks.md
+  s_b1d061ec182ac5::t_d97fe89c8f194f 1-24
+openspec/config.yaml
+  s_b1d061ec182ac5::t_0f750d3870fd4e 6
+openspec/specs/authoritative-chests/spec.md
+  s_b1d061ec182ac5::t_d041a023328eb5 149-160
+openspec/specs/authoritative-crafting/spec.md
+  s_b1d061ec182ac5::t_d0b56302562ffe 10,32-43,46,49-58
+openspec/specs/authoritative-daylight/spec.md
+  s_b1d061ec182ac5::t_486fd08eb0a2d4 52,57,72,77
+openspec/specs/authoritative-furnaces/spec.md
+  s_b1d061ec182ac5::t_66ebad5fae80f2 34,36,41-42,44,46-52,54,67,79-83,98-103,105,115-116,120-132,222-233
+openspec/specs/authoritative-health/spec.md
+  s_b1d061ec182ac5::t_74d8e6449529f2 127-128,131,134-177,180-181
+openspec/specs/authoritative-inventory/spec.md
+  s_b1d061ec182ac5::t_3c5e2d54f067f0 8,30-38,205-208,210-211,215,220,225,235,238-240
+openspec/specs/authoritative-mining/spec.md
+  s_b1d061ec182ac5::t_1610b9e924bf99 35,77-90
+openspec/specs/bounded-benchmark-workload/spec.md
+  s_b1d061ec182ac5::t_10f7265fd4ae8e 18-22,26,60-61,64-65,69,72-76,78-79,86-87,90,105,108,110,112
+openspec/specs/common-block-materials/spec.md
+  s_b1d061ec182ac5::t_a57d8e75f8e7d7 1-100
+openspec/specs/deterministic-tree-generation/spec.md
+  s_b1d061ec182ac5::t_2995a27c0a9e29 1-61
+openspec/specs/hardware-performance-baselines/spec.md
+  s_b1d061ec182ac5::t_d2b090779d2d7d 19,21-24,26-27,31,36,44,65-67,70,72,74-76,79-83,85-86,89-90,93-94,98,101-104
+openspec/specs/natural-material-generation/spec.md
+  s_b1d061ec182ac5::t_daf2dd8ba498cf 1-93
+openspec/specs/static-block-light/spec.md
+  s_b1d061ec182ac5::t_f7cb64e2e8c02c 1-87
+openspec/specs/visual-verification/spec.md
+  s_b1d061ec182ac5::t_76fb5286fa51cf 132-135,151-196,219,222,227-232,234-235,239-244,246,248-249
+openspec/specs/voxel-visual-presentation/spec.md
+  s_b1d061ec182ac5::t_a3e683f604c304 8-12,33-49,112,119,122-123,127,136-141,170-220
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.21",
+  "base_commit_sha": "80140ea07a28d3ba4e157a4e2d9bfa16ad72f05f",
+  "prompts": {},
+  "sessions": {
+    "s_b1d061ec182ac5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fb3c8-79e9-70c1-8c00-86412dd3809b",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "chenyang <904852749@qq.com>"
+    }
+  }
+}
