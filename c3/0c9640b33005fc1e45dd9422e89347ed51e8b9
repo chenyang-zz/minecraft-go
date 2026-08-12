@@ -1,0 +1,21 @@
+docs/superpowers/specs/2026-08-12-rust-engine-go-rules-design.md
+  s_b1d061ec182ac5::t_3ca47a99657648 1-107,110-117,119-171,174-225,227-347
+  s_b1d061ec182ac5::t_111e9362b9157d 118,226
+  s_b1d061ec182ac5::t_5590d95eb6a5c0 108-109,172-173
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.21",
+  "base_commit_sha": "c30c9640b33005fc1e45dd9422e89347ed51e8b9",
+  "prompts": {},
+  "sessions": {
+    "s_b1d061ec182ac5": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019fb3c8-79e9-70c1-8c00-86412dd3809b",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "chenyang <904852749@qq.com>"
+    }
+  }
+}
